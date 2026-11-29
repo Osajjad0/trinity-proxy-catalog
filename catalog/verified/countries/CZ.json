@@ -2,6 +2,111 @@
  "schema_version": 1,
  "endpoints": [
   {
+   "address": "45.151.183.22",
+   "port": 443,
+   "observed_country": "CZ",
+   "egress_ip": "45.151.183.22",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-11-29T17:00:40Z",
+   "verification_age_s": 613,
+   "source_countries": [
+    "CZ"
+   ],
+   "sources": [
+    "catalog:CZ"
+   ],
+   "score": 26,
+   "last_rtt_ms": 667,
+   "last_success": "2026-11-29T17:00:40Z",
+   "success_count": 38,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "isp",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 510362,
+   "speed_ul_bps": 355383,
+   "success_ratio": 1.0,
+   "quality_rank": 1
+  },
+  {
+   "address": "46.28.70.117",
+   "port": 443,
+   "observed_country": "CZ",
+   "egress_ip": "2a05:9403::a79",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-11-29T17:00:40Z",
+   "verification_age_s": 613,
+   "source_countries": [
+    "CZ"
+   ],
+   "sources": [
+    "catalog:CZ"
+   ],
+   "score": 25,
+   "last_rtt_ms": 631,
+   "last_success": "2026-11-29T17:00:40Z",
+   "success_count": 38,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 475924,
+   "speed_ul_bps": 346301,
+   "success_ratio": 1.0,
+   "quality_rank": 2
+  },
+  {
+   "address": "85.137.166.252",
+   "port": 443,
+   "observed_country": "CZ",
+   "egress_ip": "2a11:3b80:1::3199",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-11-29T17:00:40Z",
+   "verification_age_s": 613,
+   "source_countries": [
+    "CZ"
+   ],
+   "sources": [
+    "catalog:CZ"
+   ],
+   "score": 25,
+   "last_rtt_ms": 643,
+   "last_success": "2026-11-29T17:00:40Z",
+   "success_count": 38,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 482906,
+   "speed_ul_bps": 364373,
+   "success_ratio": 1.0,
+   "quality_rank": 3
+  },
+  {
    "address": "91.184.248.98",
    "port": 8443,
    "observed_country": "CZ",
@@ -12,7 +117,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-11-29T07:42:11Z",
-   "verification_age_s": 528,
+   "verification_age_s": 34122,
    "source_countries": [
     "CZ"
    ],
@@ -34,20 +139,20 @@
    "speed_dl_bps": 506608,
    "speed_ul_bps": 397745,
    "success_ratio": 0.97,
-   "quality_rank": 1
+   "quality_rank": 4
   },
   {
-   "address": "92.61.71.90",
-   "port": 8443,
+   "address": "85.137.166.6",
+   "port": 443,
    "observed_country": "CZ",
-   "egress_ip": "92.61.71.90",
+   "egress_ip": "2a11:3b80:1::45a1",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-11-28T23:46:07Z",
-   "verification_age_s": 29092,
+   "verification_timestamp": "2026-11-29T17:00:40Z",
+   "verification_age_s": 613,
    "source_countries": [
     "CZ"
    ],
@@ -55,10 +160,10 @@
     "catalog:CZ"
    ],
    "score": 23,
-   "last_rtt_ms": 595,
-   "last_success": "2026-11-28T23:46:07Z",
-   "success_count": 36,
-   "failure_count": 2,
+   "last_rtt_ms": 651,
+   "last_success": "2026-11-29T17:00:40Z",
+   "success_count": 37,
+   "failure_count": 1,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
@@ -66,10 +171,10 @@
    "ip_type": "datacenter",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 518805,
-   "speed_ul_bps": 345010,
-   "success_ratio": 0.95,
-   "quality_rank": 2
+   "speed_dl_bps": 474839,
+   "speed_ul_bps": 362398,
+   "success_ratio": 0.97,
+   "quality_rank": 5
   },
   {
    "address": "185.253.46.27",
@@ -82,7 +187,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-11-29T07:42:11Z",
-   "verification_age_s": 528,
+   "verification_age_s": 34122,
    "source_countries": [
     "CZ"
    ],
@@ -102,7 +207,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
-   "quality_rank": 3
+   "quality_rank": 6
   },
   {
    "address": "91.184.248.36",
@@ -115,7 +220,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-11-29T07:42:11Z",
-   "verification_age_s": 528,
+   "verification_age_s": 34122,
    "source_countries": [
     "CZ"
    ],
@@ -135,40 +240,42 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
-   "quality_rank": 4
+   "quality_rank": 7
   },
   {
-   "address": "193.124.56.99",
-   "port": 443,
+   "address": "37.46.211.176",
+   "port": 8443,
    "observed_country": "CZ",
-   "egress_ip": "2a11:3b80:1::6ec9",
+   "egress_ip": "2a00:19a0:3:d3:0:252e:d3b0:1",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-11-28T23:46:07Z",
-   "verification_age_s": 29092,
+   "verification_timestamp": "2026-11-29T17:00:40Z",
+   "verification_age_s": 613,
    "source_countries": [
     "CZ"
    ],
    "sources": [
     "catalog:CZ"
    ],
-   "score": 18,
-   "last_rtt_ms": 574,
-   "last_success": "2026-11-28T23:46:07Z",
+   "score": 20,
+   "last_rtt_ms": 634,
+   "last_success": "2026-11-29T17:00:40Z",
    "success_count": 35,
-   "failure_count": 1,
+   "failure_count": 3,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
    "risk": "low",
-   "ip_type": "isp",
+   "ip_type": "datacenter",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "success_ratio": 0.97,
-   "quality_rank": 5
+   "speed_dl_bps": 466716,
+   "speed_ul_bps": 344788,
+   "success_ratio": 0.92,
+   "quality_rank": 8
   },
   {
    "address": "91.184.248.209",
@@ -181,7 +288,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-11-29T07:42:11Z",
-   "verification_age_s": 528,
+   "verification_age_s": 34122,
    "source_countries": [
     "CZ"
    ],
@@ -201,7 +308,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 0.97,
-   "quality_rank": 6
+   "quality_rank": 9
   },
   {
    "address": "91.184.248.209",
@@ -214,7 +321,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-11-29T07:42:11Z",
-   "verification_age_s": 528,
+   "verification_age_s": 34122,
    "source_countries": [
     "CZ"
    ],
@@ -234,7 +341,42 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 0.97,
-   "quality_rank": 7
+   "quality_rank": 10
+  },
+  {
+   "address": "185.253.46.235",
+   "port": 443,
+   "observed_country": "CZ",
+   "egress_ip": "2a0a:8c41::297",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-11-29T17:00:40Z",
+   "verification_age_s": 613,
+   "source_countries": [
+    "CZ"
+   ],
+   "sources": [
+    "catalog:CZ"
+   ],
+   "score": 15,
+   "last_rtt_ms": 606,
+   "last_success": "2026-11-29T17:00:40Z",
+   "success_count": 30,
+   "failure_count": 6,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 465575,
+   "speed_ul_bps": 385937,
+   "success_ratio": 0.83,
+   "quality_rank": 11
   }
  ]
 }
