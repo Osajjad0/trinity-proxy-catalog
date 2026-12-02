@@ -2,17 +2,17 @@
  "schema_version": 1,
  "endpoints": [
   {
-   "address": "158.180.5.171",
+   "address": "45.32.243.13",
    "port": 443,
    "observed_country": "AU",
-   "egress_ip": "158.180.5.171",
+   "egress_ip": "2401:c080:1800:1b27:5400:6ff:fe52:4d37",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
    "source_countries": [
     "AU"
    ],
@@ -20,9 +20,9 @@
     "catalog:AU"
    ],
    "score": 24,
-   "last_rtt_ms": 838,
-   "last_success": "2026-12-01T22:50:59Z",
-   "success_count": 96,
+   "last_rtt_ms": 818,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 128,
    "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
@@ -31,34 +31,34 @@
    "ip_type": "datacenter",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 397004,
-   "speed_ul_bps": 319039,
+   "speed_dl_bps": 357076,
+   "speed_ul_bps": 272671,
    "success_ratio": 1.0,
    "quality_rank": 1
   },
   {
-   "address": "154.26.156.24",
+   "address": "172.105.173.161",
    "port": 443,
    "observed_country": "AU",
-   "egress_ip": "2407:3641:2283:2407::1",
+   "egress_ip": "2400:8907::2000:a2ff:fe66:33fe",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
    "source_countries": [
     "AU"
    ],
    "sources": [
     "catalog:AU"
    ],
-   "score": 20,
-   "last_rtt_ms": 987,
-   "last_success": "2026-12-01T22:50:59Z",
-   "success_count": 93,
-   "failure_count": 3,
+   "score": 24,
+   "last_rtt_ms": 843,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 97,
+   "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
@@ -66,10 +66,150 @@
    "ip_type": "datacenter",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 313871,
-   "speed_ul_bps": 207739,
-   "success_ratio": 0.97,
+   "speed_dl_bps": 372171,
+   "speed_ul_bps": 326911,
+   "success_ratio": 1.0,
    "quality_rank": 2
+  },
+  {
+   "address": "3.27.159.64",
+   "port": 443,
+   "observed_country": "AU",
+   "egress_ip": "2406:da1c:17c9:5800:5e4e:3eda:e13a:792f",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
+   "source_countries": [
+    "AU"
+   ],
+   "sources": [
+    "catalog:AU"
+   ],
+   "score": 23,
+   "last_rtt_ms": 837,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 128,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 312187,
+   "speed_ul_bps": 191747,
+   "success_ratio": 1.0,
+   "quality_rank": 3
+  },
+  {
+   "address": "207.148.81.4",
+   "port": 443,
+   "observed_country": "AU",
+   "egress_ip": "2001:19f0:5801:933:5400:6ff:fe52:5524",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
+   "source_countries": [
+    "AU"
+   ],
+   "sources": [
+    "catalog:AU"
+   ],
+   "score": 23,
+   "last_rtt_ms": 839,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 128,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 380763,
+   "speed_ul_bps": 195237,
+   "success_ratio": 1.0,
+   "quality_rank": 4
+  },
+  {
+   "address": "192.9.162.124",
+   "port": 8443,
+   "observed_country": "AU",
+   "egress_ip": "192.9.162.124",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
+   "source_countries": [
+    "AU"
+   ],
+   "sources": [
+    "catalog:AU"
+   ],
+   "score": 22,
+   "last_rtt_ms": 854,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 96,
+   "failure_count": 1,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 371059,
+   "speed_ul_bps": 273431,
+   "success_ratio": 0.99,
+   "quality_rank": 5
+  },
+  {
+   "address": "207.211.157.214",
+   "port": 443,
+   "observed_country": "AU",
+   "egress_ip": "207.211.157.214",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
+   "source_countries": [
+    "AU"
+   ],
+   "sources": [
+    "catalog:AU"
+   ],
+   "score": 22,
+   "last_rtt_ms": 905,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 127,
+   "failure_count": 1,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 342744,
+   "speed_ul_bps": 272378,
+   "success_ratio": 0.99,
+   "quality_rank": 6
   },
   {
    "address": "45.77.236.204",
@@ -81,8 +221,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
    "source_countries": [
     "AU"
    ],
@@ -90,9 +230,9 @@
     "catalog:AU"
    ],
    "score": 18,
-   "last_rtt_ms": 796,
-   "last_success": "2026-12-01T22:50:59Z",
-   "success_count": 219,
+   "last_rtt_ms": 840,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 220,
    "failure_count": 1,
    "status": "verified",
    "capability": "passthrough",
@@ -104,160 +244,20 @@
    "speed_dl_bps": 411285,
    "speed_ul_bps": 322968,
    "success_ratio": 1.0,
-   "quality_rank": 3
-  },
-  {
-   "address": "46.250.242.104",
-   "port": 443,
-   "observed_country": "AU",
-   "egress_ip": "2407:3641:2331:8017::1",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
-   "source_countries": [
-    "AU"
-   ],
-   "sources": [
-    "catalog:AU"
-   ],
-   "score": 17,
-   "last_rtt_ms": 983,
-   "last_success": "2026-12-01T22:50:59Z",
-   "success_count": 122,
-   "failure_count": 6,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 322910,
-   "speed_ul_bps": 275037,
-   "success_ratio": 0.95,
-   "quality_rank": 4
-  },
-  {
-   "address": "46.250.244.12",
-   "port": 443,
-   "observed_country": "AU",
-   "egress_ip": "2407:3641:2328:9830::1",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
-   "source_countries": [
-    "AU"
-   ],
-   "sources": [
-    "catalog:AU"
-   ],
-   "score": 16,
-   "last_rtt_ms": 990,
-   "last_success": "2026-12-01T22:50:59Z",
-   "success_count": 122,
-   "failure_count": 6,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 229127,
-   "speed_ul_bps": 236708,
-   "success_ratio": 0.95,
-   "quality_rank": 5
-  },
-  {
-   "address": "170.64.152.77",
-   "port": 7443,
-   "observed_country": "AU",
-   "egress_ip": "170.64.152.77",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
-   "source_countries": [
-    "AU"
-   ],
-   "sources": [
-    "catalog:AU"
-   ],
-   "score": 0,
-   "last_rtt_ms": 798,
-   "last_success": "2026-12-01T22:50:59Z",
-   "success_count": 96,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "high",
-   "ip_type": "vpn/proxy",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 602233,
-   "speed_ul_bps": 355586,
-   "success_ratio": 1.0,
-   "quality_rank": 6
-  },
-  {
-   "address": "192.9.190.80",
-   "port": 23862,
-   "observed_country": "AU",
-   "egress_ip": "192.9.190.80",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
-   "source_countries": [
-    "AU"
-   ],
-   "sources": [
-    "catalog:AU"
-   ],
-   "score": 0,
-   "last_rtt_ms": 800,
-   "last_success": "2026-12-01T22:50:59Z",
-   "success_count": 96,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "high",
-   "ip_type": "vpn/proxy",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 302027,
-   "speed_ul_bps": 265882,
-   "success_ratio": 1.0,
    "quality_rank": 7
   },
   {
-   "address": "152.67.101.72",
-   "port": 23010,
+   "address": "176.97.68.17",
+   "port": 443,
    "observed_country": "AU",
-   "egress_ip": "152.67.101.72",
+   "egress_ip": "176.97.68.17",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
    "source_countries": [
     "AU"
    ],
@@ -265,9 +265,9 @@
     "catalog:AU"
    ],
    "score": 0,
-   "last_rtt_ms": 840,
-   "last_success": "2026-12-01T22:50:59Z",
-   "success_count": 96,
+   "last_rtt_ms": 846,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 97,
    "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
@@ -276,6 +276,8 @@
    "ip_type": "vpn/proxy",
    "confidence": "high",
    "source": "ip-api+ipwho",
+   "speed_dl_bps": 305973,
+   "speed_ul_bps": 254330,
    "success_ratio": 1.0,
    "quality_rank": 8
   }

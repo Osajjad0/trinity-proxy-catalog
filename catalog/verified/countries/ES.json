@@ -2,27 +2,27 @@
  "schema_version": 1,
  "endpoints": [
   {
-   "address": "172.233.96.242",
+   "address": "94.143.138.159",
    "port": 443,
    "observed_country": "ES",
-   "egress_ip": "2a01:7e02::2000:d0ff:feb1:c41c",
+   "egress_ip": "94.143.138.159",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
    "source_countries": [
     "ES"
    ],
    "sources": [
     "catalog:ES"
    ],
-   "score": 32,
-   "last_rtt_ms": 420,
-   "last_success": "2026-12-01T22:50:59Z",
-   "success_count": 31,
+   "score": 34,
+   "last_rtt_ms": 427,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 33,
    "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
@@ -31,93 +31,155 @@
    "ip_type": "datacenter",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 689186,
-   "speed_ul_bps": 545724,
+   "speed_dl_bps": 815066,
+   "speed_ul_bps": 611353,
    "success_ratio": 1.0,
    "quality_rank": 1
   },
   {
-   "address": "172.233.97.34",
-   "port": 443,
+   "address": "185.232.205.200",
+   "port": 8443,
    "observed_country": "ES",
-   "egress_ip": "2a01:7e02::f03c:95ff:fea8:4f",
+   "egress_ip": "2a0d:6c2:12:234::",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
    "source_countries": [
     "ES"
    ],
    "sources": [
     "catalog:ES"
    ],
-   "score": 32,
-   "last_rtt_ms": 426,
-   "last_success": "2026-12-01T22:50:59Z",
+   "score": 26,
+   "last_rtt_ms": 373,
+   "last_success": "2026-12-02T21:43:32Z",
    "success_count": 31,
    "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
    "risk": "low",
-   "ip_type": "datacenter",
+   "ip_type": "isp",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 719324,
-   "speed_ul_bps": 445955,
    "success_ratio": 1.0,
    "quality_rank": 2
   },
   {
-   "address": "172.233.116.56",
+   "address": "185.232.205.100",
    "port": 2053,
    "observed_country": "ES",
-   "egress_ip": "2a01:7e02::2000:fff:fede:10df",
+   "egress_ip": "2a0d:6c2:12:1a4::",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
    "source_countries": [
     "ES"
    ],
    "sources": [
     "catalog:ES"
    ],
-   "score": 32,
-   "last_rtt_ms": 431,
-   "last_success": "2026-12-01T22:50:59Z",
+   "score": 25,
+   "last_rtt_ms": 377,
+   "last_success": "2026-12-02T21:43:32Z",
    "success_count": 31,
    "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
    "risk": "low",
-   "ip_type": "datacenter",
+   "ip_type": "isp",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 720407,
-   "speed_ul_bps": 523444,
    "success_ratio": 1.0,
    "quality_rank": 3
   },
   {
-   "address": "141.253.194.63",
+   "address": "185.237.234.67",
    "port": 443,
    "observed_country": "ES",
-   "egress_ip": "2a09:bac5:3109:363c::567:3",
+   "egress_ip": "185.237.234.67",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-01T22:50:59Z",
-   "verification_age_s": 538,
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
+   "source_countries": [
+    "ES"
+   ],
+   "sources": [
+    "catalog:ES"
+   ],
+   "score": 25,
+   "last_rtt_ms": 399,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 31,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "isp",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 1.0,
+   "quality_rank": 4
+  },
+  {
+   "address": "185.114.73.145",
+   "port": 443,
+   "observed_country": "ES",
+   "egress_ip": "185.114.73.145",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
+   "source_countries": [
+    "ES"
+   ],
+   "sources": [
+    "catalog:ES"
+   ],
+   "score": 12,
+   "last_rtt_ms": 383,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 24,
+   "failure_count": 7,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "medium",
+   "source": "ip-api",
+   "success_ratio": 0.77,
+   "quality_rank": 5
+  },
+  {
+   "address": "93.93.119.91",
+   "port": 443,
+   "observed_country": "ES",
+   "egress_ip": "93.93.119.91",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-02T21:43:32Z",
+   "verification_age_s": 483,
    "source_countries": [
     "ES"
    ],
@@ -125,10 +187,10 @@
     "catalog:ES"
    ],
    "score": 0,
-   "last_rtt_ms": 430,
-   "last_success": "2026-12-01T22:50:59Z",
-   "success_count": 30,
-   "failure_count": 1,
+   "last_rtt_ms": 432,
+   "last_success": "2026-12-02T21:43:32Z",
+   "success_count": 33,
+   "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
@@ -136,10 +198,8 @@
    "ip_type": "vpn/proxy",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 720228,
-   "speed_ul_bps": 451922,
-   "success_ratio": 0.97,
-   "quality_rank": 4
+   "success_ratio": 1.0,
+   "quality_rank": 6
   }
  ]
 }
