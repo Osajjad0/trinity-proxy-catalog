@@ -12,7 +12,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-04T11:06:37Z",
-   "verification_age_s": 566,
+   "verification_age_s": 36141,
    "source_countries": [
     "RU"
    ],
@@ -47,7 +47,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-04T11:06:37Z",
-   "verification_age_s": 566,
+   "verification_age_s": 36141,
    "source_countries": [
     "RU"
    ],
@@ -82,7 +82,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-04T11:06:37Z",
-   "verification_age_s": 566,
+   "verification_age_s": 36141,
    "source_countries": [
     "RU"
    ],
@@ -115,7 +115,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-04T11:06:37Z",
-   "verification_age_s": 566,
+   "verification_age_s": 36141,
    "source_countries": [
     "RU"
    ],
@@ -138,6 +138,39 @@
    "quality_rank": 4
   },
   {
+   "address": "92.241.18.106",
+   "port": 443,
+   "observed_country": "RU",
+   "egress_ip": "92.241.18.106",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-04T21:00:12Z",
+   "verification_age_s": 526,
+   "source_countries": [
+    "RU"
+   ],
+   "sources": [
+    "catalog:RU"
+   ],
+   "score": 15,
+   "last_rtt_ms": 911,
+   "last_success": "2026-12-04T21:00:12Z",
+   "success_count": 11,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "unknown",
+   "ip_type": "unknown",
+   "confidence": "unknown",
+   "source": "unknown",
+   "success_ratio": 1.0,
+   "quality_rank": 5
+  },
+  {
    "address": "5.42.113.212",
    "port": 443,
    "observed_country": "RU",
@@ -148,7 +181,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-04T11:06:37Z",
-   "verification_age_s": 566,
+   "verification_age_s": 36141,
    "source_countries": [
     "RU"
    ],
@@ -168,7 +201,7 @@
    "confidence": "unknown",
    "source": "unknown",
    "success_ratio": 0.45,
-   "quality_rank": 5
+   "quality_rank": 6
   },
   {
    "address": "89.110.89.229",
@@ -181,7 +214,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-04T11:06:37Z",
-   "verification_age_s": 566,
+   "verification_age_s": 36141,
    "source_countries": [
     "RU"
    ],
@@ -201,7 +234,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
-   "quality_rank": 6
+   "quality_rank": 7
   },
   {
    "address": "89.110.89.229",
@@ -214,7 +247,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-04T11:06:37Z",
-   "verification_age_s": 566,
+   "verification_age_s": 36141,
    "source_countries": [
     "RU"
    ],
@@ -234,7 +267,40 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
-   "quality_rank": 7
+   "quality_rank": 8
+  },
+  {
+   "address": "77.246.156.46",
+   "port": 8443,
+   "observed_country": "RU",
+   "egress_ip": "185.146.158.78",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-04T21:00:12Z",
+   "verification_age_s": 526,
+   "source_countries": [
+    "RU"
+   ],
+   "sources": [
+    "catalog:RU"
+   ],
+   "score": 0,
+   "last_rtt_ms": 882,
+   "last_success": "2026-12-04T21:00:12Z",
+   "success_count": 10,
+   "failure_count": 1,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 0.91,
+   "quality_rank": 9
   }
  ]
 }
