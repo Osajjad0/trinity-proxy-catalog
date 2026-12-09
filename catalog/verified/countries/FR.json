@@ -11,7 +11,7 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-09T04:53:14Z",
+   "verification_timestamp": "2026-12-09T21:22:03Z",
    "verification_age_s": 511,
    "source_countries": [
     "FR"
@@ -19,10 +19,10 @@
    "sources": [
     "catalog:FR"
    ],
-   "score": 55,
-   "last_rtt_ms": 408,
-   "last_success": "2026-12-09T04:53:14Z",
-   "success_count": 211,
+   "score": 51,
+   "last_rtt_ms": 532,
+   "last_success": "2026-12-09T21:22:03Z",
+   "success_count": 212,
    "failure_count": 1,
    "status": "verified",
    "capability": "passthrough",
@@ -46,7 +46,7 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-09T04:53:14Z",
+   "verification_timestamp": "2026-12-09T21:22:03Z",
    "verification_age_s": 511,
    "source_countries": [
     "FR"
@@ -55,9 +55,9 @@
     "catalog:FR"
    ],
    "score": 51,
-   "last_rtt_ms": 573,
-   "last_success": "2026-12-09T04:53:14Z",
-   "success_count": 211,
+   "last_rtt_ms": 716,
+   "last_success": "2026-12-09T21:22:03Z",
+   "success_count": 212,
    "failure_count": 1,
    "status": "verified",
    "capability": "passthrough",
@@ -72,16 +72,16 @@
    "quality_rank": 2
   },
   {
-   "address": "153.56.171.97",
-   "port": 2053,
+   "address": "173.212.207.89",
+   "port": 8443,
    "observed_country": "FR",
-   "egress_ip": "153.56.171.124",
+   "egress_ip": "2a02:c207:2251:2039::1",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-09T04:53:14Z",
+   "verification_timestamp": "2026-12-09T21:22:03Z",
    "verification_age_s": 511,
    "source_countries": [
     "FR"
@@ -89,9 +89,9 @@
    "sources": [
     "catalog:FR"
    ],
-   "score": 24,
-   "last_rtt_ms": 415,
-   "last_success": "2026-12-09T04:53:14Z",
+   "score": 20,
+   "last_rtt_ms": 554,
+   "last_success": "2026-12-09T21:22:03Z",
    "success_count": 7,
    "failure_count": 0,
    "status": "verified",
@@ -105,16 +105,16 @@
    "quality_rank": 3
   },
   {
-   "address": "153.56.171.124",
-   "port": 2053,
+   "address": "161.97.169.200",
+   "port": 443,
    "observed_country": "FR",
-   "egress_ip": "153.56.171.124",
+   "egress_ip": "2a02:c207:2317:8128::1",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-09T04:53:14Z",
+   "verification_timestamp": "2026-12-09T21:22:03Z",
    "verification_age_s": 511,
    "source_countries": [
     "FR"
@@ -122,11 +122,11 @@
    "sources": [
     "catalog:FR"
    ],
-   "score": 24,
-   "last_rtt_ms": 422,
-   "last_success": "2026-12-09T04:53:14Z",
-   "success_count": 7,
-   "failure_count": 0,
+   "score": 15,
+   "last_rtt_ms": 535,
+   "last_success": "2026-12-09T21:22:03Z",
+   "success_count": 6,
+   "failure_count": 1,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
@@ -134,53 +134,86 @@
    "ip_type": "datacenter",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "success_ratio": 1.0,
+   "success_ratio": 0.86,
    "quality_rank": 4
   },
   {
-   "address": "153.56.171.124",
-   "port": 8443,
+   "address": "153.56.171.216",
+   "port": 443,
    "observed_country": "FR",
-   "egress_ip": "153.56.171.124",
+   "egress_ip": "153.56.171.216",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-09T04:53:14Z",
+   "verification_timestamp": "2026-12-09T21:22:03Z",
    "verification_age_s": 511,
    "source_countries": [
-    "FR"
+    "EE"
    ],
    "sources": [
-    "catalog:FR"
+    "catalog:EE"
    ],
-   "score": 24,
-   "last_rtt_ms": 422,
-   "last_success": "2026-12-09T04:53:14Z",
-   "success_count": 7,
+   "score": 0,
+   "last_rtt_ms": 501,
+   "last_success": "2026-12-09T21:22:03Z",
+   "success_count": 33,
    "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
+   "risk": "high",
+   "ip_type": "vpn/proxy",
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
    "quality_rank": 5
   },
   {
-   "address": "161.97.179.61",
-   "port": 443,
+   "address": "153.56.171.216",
+   "port": 8443,
    "observed_country": "FR",
-   "egress_ip": "2a02:c207:2303:2759::1",
+   "egress_ip": "153.56.171.216",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-09T04:53:14Z",
+   "verification_timestamp": "2026-12-09T21:22:03Z",
+   "verification_age_s": 511,
+   "source_countries": [
+    "EE"
+   ],
+   "sources": [
+    "catalog:EE"
+   ],
+   "score": 0,
+   "last_rtt_ms": 515,
+   "last_success": "2026-12-09T21:22:03Z",
+   "success_count": 33,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 1.0,
+   "quality_rank": 6
+  },
+  {
+   "address": "152.228.191.232",
+   "port": 443,
+   "observed_country": "FR",
+   "egress_ip": "152.228.191.1",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-09T21:22:03Z",
    "verification_age_s": 511,
    "source_countries": [
     "FR"
@@ -188,86 +221,20 @@
    "sources": [
     "catalog:FR"
    ],
-   "score": 23,
-   "last_rtt_ms": 432,
-   "last_success": "2026-12-09T04:53:14Z",
+   "score": 0,
+   "last_rtt_ms": 550,
+   "last_success": "2026-12-09T21:22:03Z",
    "success_count": 7,
    "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "success_ratio": 1.0,
-   "quality_rank": 6
-  },
-  {
-   "address": "153.56.171.97",
-   "port": 8443,
-   "observed_country": "FR",
-   "egress_ip": "153.56.171.124",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-08T18:47:28Z",
-   "verification_age_s": 36857,
-   "source_countries": [
-    "FR"
-   ],
-   "sources": [
-    "catalog:FR"
-   ],
-   "score": 20,
-   "last_rtt_ms": 557,
-   "last_success": "2026-12-08T18:47:28Z",
-   "success_count": 7,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
+   "risk": "high",
+   "ip_type": "vpn/proxy",
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
    "quality_rank": 7
-  },
-  {
-   "address": "156.67.26.26",
-   "port": 8443,
-   "observed_country": "FR",
-   "egress_ip": "2a02:c207:3019:5283::1",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-08T18:47:28Z",
-   "verification_age_s": 36857,
-   "source_countries": [
-    "FR"
-   ],
-   "sources": [
-    "catalog:FR"
-   ],
-   "score": 20,
-   "last_rtt_ms": 641,
-   "last_success": "2026-12-08T18:47:28Z",
-   "success_count": 7,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "success_ratio": 1.0,
-   "quality_rank": 8
   }
  ]
 }
