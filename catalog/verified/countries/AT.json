@@ -2,28 +2,63 @@
  "schema_version": 1,
  "endpoints": [
   {
-   "address": "152.53.111.168",
+   "address": "37.252.189.207",
    "port": 443,
    "observed_country": "AT",
-   "egress_ip": "2a0a:4cc0:80:3e47:18d1:ceff:fe2c:3d9b",
+   "egress_ip": "2a00:63c1:e:207::2",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-09T21:22:03Z",
-   "verification_age_s": 511,
+   "verification_timestamp": "2026-12-10T10:30:19Z",
+   "verification_age_s": 535,
    "source_countries": [
     "AT"
    ],
    "sources": [
     "catalog:AT"
    ],
-   "score": 10,
-   "last_rtt_ms": 569,
-   "last_success": "2026-12-09T21:22:03Z",
-   "success_count": 43,
-   "failure_count": 14,
+   "score": 26,
+   "last_rtt_ms": 690,
+   "last_success": "2026-12-10T10:30:19Z",
+   "success_count": 57,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 487997,
+   "speed_ul_bps": 464057,
+   "success_ratio": 1.0,
+   "quality_rank": 1
+  },
+  {
+   "address": "87.251.69.44",
+   "port": 443,
+   "observed_country": "AT",
+   "egress_ip": "87.251.69.44",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-10T10:30:19Z",
+   "verification_age_s": 535,
+   "source_countries": [
+    "AT"
+   ],
+   "sources": [
+    "catalog:AT"
+   ],
+   "score": 0,
+   "last_rtt_ms": 725,
+   "last_success": "2026-12-10T10:30:19Z",
+   "success_count": 34,
+   "failure_count": 23,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
@@ -31,10 +66,8 @@
    "ip_type": "isp",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 467004,
-   "speed_ul_bps": 501707,
-   "success_ratio": 0.75,
-   "quality_rank": 1
+   "success_ratio": 0.6,
+   "quality_rank": 2
   }
  ]
 }
