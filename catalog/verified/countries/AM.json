@@ -2,6 +2,41 @@
  "schema_version": 1,
  "endpoints": [
   {
+   "address": "2.56.204.246",
+   "port": 443,
+   "observed_country": "AM",
+   "egress_ip": "2.56.204.246",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-16T19:00:12Z",
+   "verification_age_s": 505,
+   "source_countries": [
+    "AM"
+   ],
+   "sources": [
+    "catalog:AM"
+   ],
+   "score": 22,
+   "last_rtt_ms": 924,
+   "last_success": "2026-12-16T19:00:12Z",
+   "success_count": 295,
+   "failure_count": 2,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 425724,
+   "speed_ul_bps": 299497,
+   "success_ratio": 0.99,
+   "quality_rank": 1
+  },
+  {
    "address": "88.218.95.171",
    "port": 8443,
    "observed_country": "AM",
@@ -11,8 +46,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-16T07:02:42Z",
-   "verification_age_s": 517,
+   "verification_timestamp": "2026-12-16T19:00:12Z",
+   "verification_age_s": 505,
    "source_countries": [
     "AM"
    ],
@@ -20,9 +55,9 @@
     "catalog:AM"
    ],
    "score": 20,
-   "last_rtt_ms": 6609,
-   "last_success": "2026-12-16T07:02:42Z",
-   "success_count": 295,
+   "last_rtt_ms": 1098,
+   "last_success": "2026-12-16T19:00:12Z",
+   "success_count": 296,
    "failure_count": 1,
    "status": "verified",
    "capability": "cf-relay",
@@ -34,7 +69,42 @@
    "speed_dl_bps": 259373,
    "speed_ul_bps": 141439,
    "success_ratio": 1.0,
-   "quality_rank": 1
+   "quality_rank": 2
+  },
+  {
+   "address": "88.218.95.171",
+   "port": 2053,
+   "observed_country": "AM",
+   "egress_ip": "88.218.95.171",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-16T19:00:12Z",
+   "verification_age_s": 505,
+   "source_countries": [
+    "AM"
+   ],
+   "sources": [
+    "catalog:AM"
+   ],
+   "score": 19,
+   "last_rtt_ms": 1109,
+   "last_success": "2026-12-16T19:00:12Z",
+   "success_count": 295,
+   "failure_count": 2,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "isp",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 256954,
+   "speed_ul_bps": 125176,
+   "success_ratio": 0.99,
+   "quality_rank": 3
   }
  ]
 }
