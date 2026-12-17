@@ -1,80 +1,80 @@
 {
- "scan_started_at": "2026-12-17T08:36:41Z",
- "scan_finished_at": "2026-12-17T08:44:35Z",
+ "scan_started_at": "2026-12-17T16:42:37Z",
+ "scan_finished_at": "2026-12-17T16:51:33Z",
  "scanner_revision": "v1.775",
  "candidate_count": 775,
  "tested_count": 775,
- "tcp_ok": 444,
- "tls_ok": 326,
- "application_ok": 315,
- "verified_count": 315,
+ "tcp_ok": 432,
+ "tls_ok": 315,
+ "application_ok": 307,
+ "verified_count": 307,
  "capability": "cf-relay",
  "capability_note": "Stage A+B verify Cloudflare-relay capability only; generic TCP forwarding is NOT verified by this feed",
  "countries": {
-  "CA": 7,
+  "US": 15,
+  "CA": 8,
   "BE": 3,
-  "AT": 7,
-  "US": 12,
-  "BR": 6,
+  "AU": 11,
+  "BG": 5,
   "BY": 4,
-  "IL": 5,
   "CH": 10,
+  "AT": 2,
   "AL": 1,
-  "BG": 8,
-  "CL": 2,
-  "AR": 1,
+  "BR": 4,
+  "IL": 6,
   "AM": 3,
-  "AU": 8,
-  "AE": 9,
-  "DO": 6,
+  "AR": 1,
+  "CL": 2,
+  "AE": 8,
+  "CZ": 4,
   "CY": 4,
-  "CZ": 5,
-  "DE": 6,
-  "DK": 4,
-  "EE": 9,
-  "ES": 5,
-  "FR": 9,
-  "FI": 8,
-  "GB": 2,
+  "DO": 6,
+  "DE": 9,
+  "DK": 9,
+  "EE": 4,
+  "SE": 4,
+  "ES": 2,
+  "FI": 5,
   "BD": 3,
-  "GE": 3,
-  "IE": 5,
+  "FR": 6,
+  "HK": 6,
+  "IE": 6,
+  "GB": 3,
   "HU": 3,
-  "HK": 7,
-  "IS": 3,
   "ID": 4,
-  "IN": 5,
-  "IT": 5,
-  "JP": 6,
-  "KR": 6,
-  "CN": 2,
-  "LT": 7,
-  "KZ": 7,
-  "NL": 11,
+  "GE": 3,
+  "IS": 3,
+  "JP": 5,
+  "IT": 11,
+  "IN": 10,
+  "KR": 9,
+  "CN": 1,
   "MX": 4,
-  "LV": 5,
-  "MD": 6,
-  "MK": 1,
-  "NO": 3,
-  "MY": 4,
-  "PL": 7,
-  "RO": 9,
-  "NZ": 1,
-  "RS": 4,
-  "PH": 2,
-  "NG": 1,
-  "SE": 5,
-  "RU": 6,
+  "LT": 6,
   "KG": 1,
-  "SK": 1,
+  "LV": 3,
+  "MD": 6,
+  "KZ": 3,
+  "MK": 1,
+  "MY": 3,
+  "NL": 6,
+  "NZ": 1,
+  "NO": 3,
+  "PL": 7,
+  "PH": 2,
+  "RO": 11,
+  "RS": 4,
+  "NG": 1,
+  "RU": 6,
+  "SG": 9,
   "SA": 2,
-  "SG": 10,
-  "TR": 5,
+  "SK": 1,
+  "TW": 5,
+  "TR": 8,
   "TH": 1,
-  "TW": 6,
   "UA": 4,
-  "SY": 1,
   "VN": 1,
+  "SY": 1,
   "ZA": 4
  },
  "country_funnel": {
@@ -88,11 +88,11 @@
   },
   "AE": {
    "source": 16,
-   "tested": 25,
-   "tcp_ok": 9,
-   "tls_ok": 9,
-   "app_ok": 9,
-   "verified": 9
+   "tested": 24,
+   "tcp_ok": 8,
+   "tls_ok": 8,
+   "app_ok": 8,
+   "verified": 8
   },
   "AL": {
    "source": 6,
@@ -120,19 +120,19 @@
   },
   "AT": {
    "source": 88,
-   "tested": 23,
-   "tcp_ok": 7,
-   "tls_ok": 7,
-   "app_ok": 7,
-   "verified": 7
+   "tested": 18,
+   "tcp_ok": 2,
+   "tls_ok": 2,
+   "app_ok": 2,
+   "verified": 2
   },
   "AU": {
    "source": 40,
-   "tested": 24,
-   "tcp_ok": 8,
-   "tls_ok": 8,
-   "app_ok": 8,
-   "verified": 8
+   "tested": 27,
+   "tcp_ok": 11,
+   "tls_ok": 11,
+   "app_ok": 11,
+   "verified": 11
   },
   "AZ": {
    "source": 2,
@@ -168,11 +168,11 @@
   },
   "BG": {
    "source": 63,
-   "tested": 24,
-   "tcp_ok": 8,
-   "tls_ok": 8,
-   "app_ok": 8,
-   "verified": 8
+   "tested": 21,
+   "tcp_ok": 5,
+   "tls_ok": 5,
+   "app_ok": 5,
+   "verified": 5
   },
   "BH": {
    "source": 2,
@@ -184,11 +184,11 @@
   },
   "BR": {
    "source": 9,
-   "tested": 15,
-   "tcp_ok": 6,
-   "tls_ok": 6,
-   "app_ok": 6,
-   "verified": 6
+   "tested": 13,
+   "tcp_ok": 4,
+   "tls_ok": 4,
+   "app_ok": 4,
+   "verified": 4
   },
   "BY": {
    "source": 9,
@@ -200,11 +200,11 @@
   },
   "CA": {
    "source": 81,
-   "tested": 23,
-   "tcp_ok": 7,
-   "tls_ok": 7,
-   "app_ok": 7,
-   "verified": 7
+   "tested": 24,
+   "tcp_ok": 8,
+   "tls_ok": 8,
+   "app_ok": 8,
+   "verified": 8
   },
   "CH": {
    "source": 179,
@@ -224,11 +224,11 @@
   },
   "CN": {
    "source": 5,
-   "tested": 7,
-   "tcp_ok": 2,
-   "tls_ok": 2,
-   "app_ok": 2,
-   "verified": 2
+   "tested": 6,
+   "tcp_ok": 1,
+   "tls_ok": 1,
+   "app_ok": 1,
+   "verified": 1
   },
   "CO": {
    "source": 1,
@@ -248,27 +248,27 @@
   },
   "CZ": {
    "source": 118,
-   "tested": 21,
-   "tcp_ok": 5,
-   "tls_ok": 5,
-   "app_ok": 5,
-   "verified": 5
-  },
-  "DE": {
-   "source": 3699,
-   "tested": 22,
-   "tcp_ok": 6,
-   "tls_ok": 6,
-   "app_ok": 6,
-   "verified": 6
-  },
-  "DK": {
-   "source": 43,
    "tested": 20,
    "tcp_ok": 4,
    "tls_ok": 4,
    "app_ok": 4,
    "verified": 4
+  },
+  "DE": {
+   "source": 3699,
+   "tested": 25,
+   "tcp_ok": 9,
+   "tls_ok": 9,
+   "app_ok": 9,
+   "verified": 9
+  },
+  "DK": {
+   "source": 43,
+   "tested": 25,
+   "tcp_ok": 9,
+   "tls_ok": 9,
+   "app_ok": 9,
+   "verified": 9
   },
   "DO": {
    "source": 6,
@@ -280,43 +280,43 @@
   },
   "EE": {
    "source": 136,
-   "tested": 25,
-   "tcp_ok": 9,
-   "tls_ok": 9,
-   "app_ok": 9,
-   "verified": 9
+   "tested": 20,
+   "tcp_ok": 4,
+   "tls_ok": 4,
+   "app_ok": 4,
+   "verified": 4
   },
   "ES": {
    "source": 140,
+   "tested": 18,
+   "tcp_ok": 2,
+   "tls_ok": 2,
+   "app_ok": 2,
+   "verified": 2
+  },
+  "FI": {
+   "source": 1113,
    "tested": 21,
    "tcp_ok": 5,
    "tls_ok": 5,
    "app_ok": 5,
    "verified": 5
   },
-  "FI": {
-   "source": 1113,
-   "tested": 24,
-   "tcp_ok": 8,
-   "tls_ok": 8,
-   "app_ok": 8,
-   "verified": 8
-  },
   "FR": {
    "source": 579,
-   "tested": 25,
-   "tcp_ok": 9,
-   "tls_ok": 9,
-   "app_ok": 9,
-   "verified": 9
+   "tested": 22,
+   "tcp_ok": 6,
+   "tls_ok": 6,
+   "app_ok": 6,
+   "verified": 6
   },
   "GB": {
    "source": 1094,
-   "tested": 18,
-   "tcp_ok": 2,
-   "tls_ok": 2,
-   "app_ok": 2,
-   "verified": 2
+   "tested": 19,
+   "tcp_ok": 3,
+   "tls_ok": 3,
+   "app_ok": 3,
+   "verified": 3
   },
   "GE": {
    "source": 5,
@@ -344,11 +344,11 @@
   },
   "HK": {
    "source": 185,
-   "tested": 23,
-   "tcp_ok": 7,
-   "tls_ok": 7,
-   "app_ok": 7,
-   "verified": 7
+   "tested": 22,
+   "tcp_ok": 6,
+   "tls_ok": 6,
+   "app_ok": 6,
+   "verified": 6
   },
   "HR": {
    "source": 1,
@@ -376,27 +376,27 @@
   },
   "IE": {
    "source": 22,
-   "tested": 21,
-   "tcp_ok": 5,
-   "tls_ok": 5,
-   "app_ok": 5,
-   "verified": 5
+   "tested": 22,
+   "tcp_ok": 6,
+   "tls_ok": 6,
+   "app_ok": 6,
+   "verified": 6
   },
   "IL": {
    "source": 12,
-   "tested": 17,
-   "tcp_ok": 5,
-   "tls_ok": 5,
-   "app_ok": 5,
-   "verified": 5
+   "tested": 18,
+   "tcp_ok": 6,
+   "tls_ok": 6,
+   "app_ok": 6,
+   "verified": 6
   },
   "IN": {
    "source": 46,
-   "tested": 21,
-   "tcp_ok": 5,
-   "tls_ok": 5,
-   "app_ok": 5,
-   "verified": 5
+   "tested": 26,
+   "tcp_ok": 10,
+   "tls_ok": 10,
+   "app_ok": 10,
+   "verified": 10
   },
   "IQ": {
    "source": 1,
@@ -424,11 +424,11 @@
   },
   "IT": {
    "source": 39,
-   "tested": 21,
-   "tcp_ok": 5,
-   "tls_ok": 5,
-   "app_ok": 5,
-   "verified": 5
+   "tested": 27,
+   "tcp_ok": 11,
+   "tls_ok": 11,
+   "app_ok": 11,
+   "verified": 11
   },
   "JO": {
    "source": 8,
@@ -440,11 +440,11 @@
   },
   "JP": {
    "source": 407,
-   "tested": 22,
-   "tcp_ok": 6,
-   "tls_ok": 6,
-   "app_ok": 6,
-   "verified": 6
+   "tested": 21,
+   "tcp_ok": 5,
+   "tls_ok": 5,
+   "app_ok": 5,
+   "verified": 5
   },
   "KE": {
    "source": 1,
@@ -472,11 +472,11 @@
   },
   "KR": {
    "source": 78,
-   "tested": 22,
-   "tcp_ok": 6,
-   "tls_ok": 6,
-   "app_ok": 6,
-   "verified": 6
+   "tested": 25,
+   "tcp_ok": 9,
+   "tls_ok": 9,
+   "app_ok": 9,
+   "verified": 9
   },
   "KW": {
    "source": 1,
@@ -488,11 +488,11 @@
   },
   "KZ": {
    "source": 89,
-   "tested": 23,
-   "tcp_ok": 7,
-   "tls_ok": 7,
-   "app_ok": 7,
-   "verified": 7
+   "tested": 19,
+   "tcp_ok": 3,
+   "tls_ok": 3,
+   "app_ok": 3,
+   "verified": 3
   },
   "LI": {
    "source": 1,
@@ -504,11 +504,11 @@
   },
   "LT": {
    "source": 38,
-   "tested": 23,
-   "tcp_ok": 7,
-   "tls_ok": 7,
-   "app_ok": 7,
-   "verified": 7
+   "tested": 22,
+   "tcp_ok": 6,
+   "tls_ok": 6,
+   "app_ok": 6,
+   "verified": 6
   },
   "LU": {
    "source": 1,
@@ -520,11 +520,11 @@
   },
   "LV": {
    "source": 492,
-   "tested": 21,
-   "tcp_ok": 5,
-   "tls_ok": 5,
-   "app_ok": 5,
-   "verified": 5
+   "tested": 19,
+   "tcp_ok": 3,
+   "tls_ok": 3,
+   "app_ok": 3,
+   "verified": 3
   },
   "MA": {
    "source": 1,
@@ -576,11 +576,11 @@
   },
   "MY": {
    "source": 9,
-   "tested": 13,
-   "tcp_ok": 4,
-   "tls_ok": 4,
-   "app_ok": 4,
-   "verified": 4
+   "tested": 12,
+   "tcp_ok": 3,
+   "tls_ok": 3,
+   "app_ok": 3,
+   "verified": 3
   },
   "NG": {
    "source": 2,
@@ -592,11 +592,11 @@
   },
   "NL": {
    "source": 3825,
-   "tested": 27,
-   "tcp_ok": 11,
-   "tls_ok": 11,
-   "app_ok": 11,
-   "verified": 11
+   "tested": 22,
+   "tcp_ok": 6,
+   "tls_ok": 6,
+   "app_ok": 6,
+   "verified": 6
   },
   "NO": {
    "source": 14,
@@ -672,11 +672,11 @@
   },
   "RO": {
    "source": 32,
-   "tested": 25,
-   "tcp_ok": 9,
-   "tls_ok": 9,
-   "app_ok": 9,
-   "verified": 9
+   "tested": 27,
+   "tcp_ok": 11,
+   "tls_ok": 11,
+   "app_ok": 11,
+   "verified": 11
   },
   "RS": {
    "source": 12,
@@ -704,19 +704,19 @@
   },
   "SE": {
    "source": 223,
-   "tested": 21,
-   "tcp_ok": 5,
-   "tls_ok": 5,
-   "app_ok": 5,
-   "verified": 5
+   "tested": 20,
+   "tcp_ok": 4,
+   "tls_ok": 4,
+   "app_ok": 4,
+   "verified": 4
   },
   "SG": {
    "source": 448,
-   "tested": 26,
-   "tcp_ok": 10,
-   "tls_ok": 10,
-   "app_ok": 10,
-   "verified": 10
+   "tested": 25,
+   "tcp_ok": 9,
+   "tls_ok": 9,
+   "app_ok": 9,
+   "verified": 9
   },
   "SI": {
    "source": 1,
@@ -760,19 +760,19 @@
   },
   "TR": {
    "source": 96,
+   "tested": 24,
+   "tcp_ok": 8,
+   "tls_ok": 8,
+   "app_ok": 8,
+   "verified": 8
+  },
+  "TW": {
+   "source": 21,
    "tested": 21,
    "tcp_ok": 5,
    "tls_ok": 5,
    "app_ok": 5,
    "verified": 5
-  },
-  "TW": {
-   "source": 21,
-   "tested": 22,
-   "tcp_ok": 6,
-   "tls_ok": 6,
-   "app_ok": 6,
-   "verified": 6
   },
   "UA": {
    "source": 12,
@@ -784,11 +784,11 @@
   },
   "US": {
    "source": 1545,
-   "tested": 28,
-   "tcp_ok": 12,
-   "tls_ok": 12,
-   "app_ok": 12,
-   "verified": 12
+   "tested": 31,
+   "tcp_ok": 15,
+   "tls_ok": 15,
+   "app_ok": 15,
+   "verified": 15
   },
   "UZ": {
    "source": 1,
@@ -824,78 +824,78 @@
   },
   "??": {
    "source": 0,
-   "tested": 460,
-   "tcp_ok": 129,
-   "tls_ok": 11,
+   "tested": 468,
+   "tcp_ok": 125,
+   "tls_ok": 8,
    "app_ok": 0,
    "verified": 0
   }
  },
- "duration_s": 68,
+ "duration_s": 48,
  "pool_sizes": {
-  "AE": 10,
+  "AE": 8,
   "AL": 1,
   "AM": 3,
   "AR": 1,
   "AT": 8,
-  "AU": 16,
+  "AU": 18,
   "BD": 3,
   "BE": 3,
-  "BG": 10,
-  "BR": 6,
+  "BG": 13,
+  "BR": 4,
   "BY": 4,
-  "CA": 14,
-  "CH": 18,
+  "CA": 12,
+  "CH": 17,
   "CL": 2,
   "CN": 2,
   "CY": 4,
-  "CZ": 12,
+  "CZ": 9,
   "DE": 9,
-  "DK": 11,
+  "DK": 12,
   "DO": 1,
   "EE": 13,
-  "ES": 10,
-  "FI": 15,
-  "FR": 15,
-  "GB": 2,
-  "GE": 5,
+  "ES": 7,
+  "FI": 9,
+  "FR": 13,
+  "GB": 4,
+  "GE": 3,
   "HK": 7,
   "HU": 3,
   "ID": 4,
   "IE": 3,
   "IL": 5,
-  "IN": 10,
+  "IN": 11,
   "IS": 3,
-  "IT": 8,
-  "JP": 10,
+  "IT": 13,
+  "JP": 8,
   "KG": 1,
-  "KR": 9,
-  "KZ": 14,
-  "LT": 12,
-  "LV": 11,
+  "KR": 12,
+  "KZ": 9,
+  "LT": 13,
+  "LV": 8,
   "MD": 6,
   "MK": 1,
   "MX": 4,
   "MY": 4,
   "NG": 1,
-  "NL": 11,
+  "NL": 13,
   "NO": 3,
   "NZ": 1,
-  "PH": 1,
-  "PL": 9,
+  "PH": 2,
+  "PL": 8,
   "RO": 20,
   "RS": 4,
-  "RU": 9,
+  "RU": 10,
   "SA": 2,
   "SE": 6,
   "SG": 11,
   "SK": 1,
   "SY": 1,
   "TH": 1,
-  "TR": 7,
+  "TR": 10,
   "TW": 6,
   "UA": 4,
-  "US": 9,
+  "US": 13,
   "VN": 1,
   "ZA": 4
  }
