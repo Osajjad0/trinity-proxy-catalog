@@ -11,26 +11,26 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-18T01:33:50Z",
-   "verification_age_s": 484,
+   "verification_timestamp": "2026-12-18T08:28:47Z",
+   "verification_age_s": 472,
    "source_countries": [
     "ZA"
    ],
    "sources": [
     "catalog:ZA"
    ],
-   "score": 26,
-   "last_rtt_ms": 931,
-   "last_success": "2026-12-18T01:33:50Z",
-   "success_count": 237,
+   "score": 31,
+   "last_rtt_ms": 933,
+   "last_success": "2026-12-18T08:28:47Z",
+   "success_count": 238,
    "failure_count": 63,
    "status": "verified",
    "capability": "passthrough",
    "http_forwarding": false,
-   "risk": "unknown",
-   "ip_type": "unknown",
-   "confidence": "unknown",
-   "source": "unknown",
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
    "speed_dl_bps": 258546,
    "speed_ul_bps": 198358,
    "success_ratio": 0.79,
@@ -46,65 +46,30 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-18T01:33:50Z",
-   "verification_age_s": 484,
+   "verification_timestamp": "2026-12-18T08:28:47Z",
+   "verification_age_s": 472,
    "source_countries": [
     "ZA"
    ],
    "sources": [
     "catalog:ZA"
    ],
-   "score": 18,
-   "last_rtt_ms": 910,
-   "last_success": "2026-12-18T01:33:50Z",
-   "success_count": 300,
+   "score": 23,
+   "last_rtt_ms": 1062,
+   "last_success": "2026-12-18T08:28:47Z",
+   "success_count": 301,
    "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
-   "risk": "unknown",
-   "ip_type": "unknown",
-   "confidence": "unknown",
-   "source": "unknown",
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
    "speed_dl_bps": 287586,
    "speed_ul_bps": 222160,
    "success_ratio": 1.0,
    "quality_rank": 2
-  },
-  {
-   "address": "139.84.235.99",
-   "port": 443,
-   "observed_country": "ZA",
-   "egress_ip": "2a05:f480:3000:2228:5400:4ff:fea7:853e",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-18T01:33:50Z",
-   "verification_age_s": 484,
-   "source_countries": [
-    "ZA"
-   ],
-   "sources": [
-    "catalog:ZA"
-   ],
-   "score": 4,
-   "last_rtt_ms": 877,
-   "last_success": "2026-12-18T01:33:50Z",
-   "success_count": 300,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "sni-terminate",
-   "http_forwarding": false,
-   "risk": "unknown",
-   "ip_type": "unknown",
-   "confidence": "unknown",
-   "source": "unknown",
-   "speed_dl_bps": 303132,
-   "speed_ul_bps": 225736,
-   "success_ratio": 1.0,
-   "quality_rank": 3
   },
   {
    "address": "139.84.236.69",
@@ -116,28 +81,63 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-18T01:33:50Z",
-   "verification_age_s": 484,
+   "verification_timestamp": "2026-12-18T08:28:47Z",
+   "verification_age_s": 472,
    "source_countries": [
     "ZA"
    ],
    "sources": [
     "catalog:ZA"
    ],
-   "score": 2,
+   "score": 7,
    "last_rtt_ms": 915,
-   "last_success": "2026-12-18T01:33:50Z",
-   "success_count": 299,
+   "last_success": "2026-12-18T08:28:47Z",
+   "success_count": 300,
    "failure_count": 1,
    "status": "verified",
    "capability": "sni-terminate",
    "http_forwarding": false,
-   "risk": "unknown",
-   "ip_type": "unknown",
-   "confidence": "unknown",
-   "source": "unknown",
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
    "speed_dl_bps": 305077,
    "speed_ul_bps": 221609,
+   "success_ratio": 1.0,
+   "quality_rank": 3
+  },
+  {
+   "address": "139.84.235.99",
+   "port": 443,
+   "observed_country": "ZA",
+   "egress_ip": "2a05:f480:3000:2228:5400:4ff:fea7:853e",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-18T08:28:47Z",
+   "verification_age_s": 472,
+   "source_countries": [
+    "ZA"
+   ],
+   "sources": [
+    "catalog:ZA"
+   ],
+   "score": 0,
+   "last_rtt_ms": 876,
+   "last_success": "2026-12-18T08:28:47Z",
+   "success_count": 301,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "sni-terminate",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 303132,
+   "speed_ul_bps": 225736,
    "success_ratio": 1.0,
    "quality_rank": 4
   }
