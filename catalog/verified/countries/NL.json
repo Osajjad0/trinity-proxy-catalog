@@ -11,18 +11,18 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-19T18:36:48Z",
-   "verification_age_s": 478,
+   "verification_timestamp": "2026-12-19T23:11:31Z",
+   "verification_age_s": 515,
    "source_countries": [
     "NL"
    ],
    "sources": [
     "catalog:NL"
    ],
-   "score": 54,
-   "last_rtt_ms": 458,
-   "last_success": "2026-12-19T18:36:48Z",
-   "success_count": 234,
+   "score": 52,
+   "last_rtt_ms": 621,
+   "last_success": "2026-12-19T23:11:31Z",
+   "success_count": 235,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
@@ -46,8 +46,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-19T18:36:48Z",
-   "verification_age_s": 478,
+   "verification_timestamp": "2026-12-19T23:11:31Z",
+   "verification_age_s": 515,
    "source_countries": [
     "NL"
    ],
@@ -55,9 +55,9 @@
     "catalog:NL"
    ],
    "score": 50,
-   "last_rtt_ms": 501,
-   "last_success": "2026-12-19T18:36:48Z",
-   "success_count": 57,
+   "last_rtt_ms": 650,
+   "last_success": "2026-12-19T23:11:31Z",
+   "success_count": 58,
    "failure_count": 1,
    "status": "verified",
    "capability": "passthrough",
@@ -81,8 +81,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-19T18:36:48Z",
-   "verification_age_s": 478,
+   "verification_timestamp": "2026-12-19T23:11:31Z",
+   "verification_age_s": 515,
    "source_countries": [
     "NL"
    ],
@@ -90,9 +90,9 @@
     "catalog:NL"
    ],
    "score": 36,
-   "last_rtt_ms": 1122,
-   "last_success": "2026-12-19T18:36:48Z",
-   "success_count": 108,
+   "last_rtt_ms": 1197,
+   "last_success": "2026-12-19T23:11:31Z",
+   "success_count": 109,
    "failure_count": 26,
    "status": "verified",
    "capability": "passthrough",
@@ -110,14 +110,14 @@
    "address": "146.70.30.43",
    "port": 443,
    "observed_country": "NL",
-   "egress_ip": "146.185.144.129",
+   "egress_ip": null,
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-19T18:36:48Z",
-   "verification_age_s": 478,
+   "verification_timestamp": "2026-12-19T23:11:31Z",
+   "verification_age_s": 515,
    "source_countries": [
     "GB"
    ],
@@ -125,9 +125,9 @@
     "catalog:GB"
    ],
    "score": 17,
-   "last_rtt_ms": 503,
-   "last_success": "2026-12-19T18:36:48Z",
-   "success_count": 85,
+   "last_rtt_ms": 603,
+   "last_success": "2026-12-19T23:11:31Z",
+   "success_count": 86,
    "failure_count": 1,
    "status": "verified",
    "capability": "passthrough",
@@ -152,7 +152,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-19T18:36:48Z",
-   "verification_age_s": 478,
+   "verification_age_s": 16998,
    "source_countries": [
     "NL"
    ],
@@ -173,6 +173,39 @@
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
    "quality_rank": 5
+  },
+  {
+   "address": "146.185.171.211",
+   "port": 443,
+   "observed_country": "NL",
+   "egress_ip": "2a03:b0c0:0:1051::3307:9000",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-19T23:11:31Z",
+   "verification_age_s": 515,
+   "source_countries": [
+    "NL"
+   ],
+   "sources": [
+    "catalog:NL"
+   ],
+   "score": 0,
+   "last_rtt_ms": 581,
+   "last_success": "2026-12-19T23:11:31Z",
+   "success_count": 2,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "sni-terminate",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 1.0,
+   "quality_rank": 6
   }
  ]
 }
