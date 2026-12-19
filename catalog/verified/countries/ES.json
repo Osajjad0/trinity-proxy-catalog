@@ -12,7 +12,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-19T08:06:19Z",
-   "verification_age_s": 22898,
+   "verification_age_s": 38307,
    "source_countries": [
     "ES"
    ],
@@ -47,7 +47,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-19T08:06:19Z",
-   "verification_age_s": 22898,
+   "verification_age_s": 38307,
    "source_countries": [
     "ES"
    ],
@@ -82,7 +82,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-19T08:06:19Z",
-   "verification_age_s": 22898,
+   "verification_age_s": 38307,
    "source_countries": [
     "ES"
    ],
@@ -117,7 +117,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-19T08:06:19Z",
-   "verification_age_s": 22898,
+   "verification_age_s": 38307,
    "source_countries": [
     "ES"
    ],
@@ -142,6 +142,41 @@
    "quality_rank": 4
   },
   {
+   "address": "217.154.185.87",
+   "port": 443,
+   "observed_country": "ES",
+   "egress_ip": "2001:ba0:281:1100::1",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-19T18:36:48Z",
+   "verification_age_s": 478,
+   "source_countries": [
+    "ES"
+   ],
+   "sources": [
+    "catalog:ES"
+   ],
+   "score": 25,
+   "last_rtt_ms": 572,
+   "last_success": "2026-12-19T18:36:48Z",
+   "success_count": 35,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 381638,
+   "speed_ul_bps": 407285,
+   "success_ratio": 1.0,
+   "quality_rank": 5
+  },
+  {
    "address": "185.232.205.100",
    "port": 2053,
    "observed_country": "ES",
@@ -152,7 +187,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-19T14:20:46Z",
-   "verification_age_s": 431,
+   "verification_age_s": 15840,
    "source_countries": [
     "ES"
    ],
@@ -172,7 +207,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
-   "quality_rank": 5
+   "quality_rank": 6
   },
   {
    "address": "185.232.205.200",
@@ -185,7 +220,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-19T14:20:46Z",
-   "verification_age_s": 431,
+   "verification_age_s": 15840,
    "source_countries": [
     "ES"
    ],
@@ -205,7 +240,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
-   "quality_rank": 6
+   "quality_rank": 7
   },
   {
    "address": "185.114.73.145",
@@ -218,7 +253,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-19T14:20:46Z",
-   "verification_age_s": 431,
+   "verification_age_s": 15840,
    "source_countries": [
     "ES"
    ],
@@ -238,7 +273,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 0.8,
-   "quality_rank": 7
+   "quality_rank": 8
   },
   {
    "address": "34.175.202.195",
@@ -251,7 +286,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-19T08:06:19Z",
-   "verification_age_s": 22898,
+   "verification_age_s": 38307,
    "source_countries": [
     "ES"
    ],
@@ -273,7 +308,42 @@
    "speed_dl_bps": 306151,
    "speed_ul_bps": 465924,
    "success_ratio": 1.0,
-   "quality_rank": 8
+   "quality_rank": 9
+  },
+  {
+   "address": "212.227.90.142",
+   "port": 443,
+   "observed_country": "ES",
+   "egress_ip": "212.227.90.142",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-19T18:36:48Z",
+   "verification_age_s": 478,
+   "source_countries": [
+    "ES"
+   ],
+   "sources": [
+    "catalog:ES"
+   ],
+   "score": 0,
+   "last_rtt_ms": 549,
+   "last_success": "2026-12-19T18:36:48Z",
+   "success_count": 35,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 799943,
+   "speed_ul_bps": 623262,
+   "success_ratio": 1.0,
+   "quality_rank": 10
   }
  ]
 }
