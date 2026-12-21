@@ -11,8 +11,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-21T15:47:10Z",
-   "verification_age_s": 434,
+   "verification_timestamp": "2026-12-21T23:07:33Z",
+   "verification_age_s": 420,
    "source_countries": [
     "JP"
    ],
@@ -20,9 +20,9 @@
     "catalog:JP"
    ],
    "score": 49,
-   "last_rtt_ms": 708,
-   "last_success": "2026-12-21T15:47:10Z",
-   "success_count": 243,
+   "last_rtt_ms": 720,
+   "last_success": "2026-12-21T23:07:33Z",
+   "success_count": 244,
    "failure_count": 1,
    "status": "verified",
    "capability": "passthrough",
@@ -46,8 +46,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-21T15:47:10Z",
-   "verification_age_s": 434,
+   "verification_timestamp": "2026-12-21T23:07:33Z",
+   "verification_age_s": 420,
    "source_countries": [
     "JP"
    ],
@@ -55,9 +55,9 @@
     "catalog:JP"
    ],
    "score": 38,
-   "last_rtt_ms": 596,
-   "last_success": "2026-12-21T15:47:10Z",
-   "success_count": 129,
+   "last_rtt_ms": 663,
+   "last_success": "2026-12-21T23:07:33Z",
+   "success_count": 130,
    "failure_count": 15,
    "status": "verified",
    "capability": "passthrough",
@@ -72,76 +72,6 @@
    "quality_rank": 2
   },
   {
-   "address": "158.101.76.55",
-   "port": 21953,
-   "observed_country": "JP",
-   "egress_ip": "158.101.76.55",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 35990,
-   "source_countries": [
-    "JP"
-   ],
-   "sources": [
-    "catalog:JP"
-   ],
-   "score": 29,
-   "last_rtt_ms": 481,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 11,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 633030,
-   "speed_ul_bps": 482130,
-   "success_ratio": 1.0,
-   "quality_rank": 3
-  },
-  {
-   "address": "167.148.6.161",
-   "port": 2087,
-   "observed_country": "JP",
-   "egress_ip": "2406:ef80:4:3d25::1",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 35990,
-   "source_countries": [
-    "JP"
-   ],
-   "sources": [
-    "catalog:JP"
-   ],
-   "score": 28,
-   "last_rtt_ms": 523,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 11,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 624889,
-   "speed_ul_bps": 443521,
-   "success_ratio": 1.0,
-   "quality_rank": 4
-  },
-  {
    "address": "167.148.6.161",
    "port": 2083,
    "observed_country": "JP",
@@ -152,7 +82,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-21T15:47:10Z",
-   "verification_age_s": 434,
+   "verification_age_s": 26843,
    "source_countries": [
     "JP"
    ],
@@ -174,113 +104,77 @@
    "speed_dl_bps": 626123,
    "speed_ul_bps": 550570,
    "success_ratio": 1.0,
+   "quality_rank": 3
+  },
+  {
+   "address": "172.104.80.248",
+   "port": 443,
+   "observed_country": "JP",
+   "egress_ip": "2400:8902::2000:87ff:fe16:50a",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-21T23:07:33Z",
+   "verification_age_s": 420,
+   "source_countries": [
+    "JP"
+   ],
+   "sources": [
+    "catalog:JP"
+   ],
+   "score": 28,
+   "last_rtt_ms": 655,
+   "last_success": "2026-12-21T23:07:33Z",
+   "success_count": 11,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 679611,
+   "speed_ul_bps": 518215,
+   "success_ratio": 1.0,
+   "quality_rank": 4
+  },
+  {
+   "address": "161.33.4.103",
+   "port": 443,
+   "observed_country": "JP",
+   "egress_ip": "2603:c023:8:9000:133c:e491:c918:5765",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-21T23:07:33Z",
+   "verification_age_s": 420,
+   "source_countries": [
+    "JP"
+   ],
+   "sources": [
+    "catalog:JP"
+   ],
+   "score": 24,
+   "last_rtt_ms": 690,
+   "last_success": "2026-12-21T23:07:33Z",
+   "success_count": 11,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 410880,
+   "speed_ul_bps": 197499,
+   "success_ratio": 1.0,
    "quality_rank": 5
-  },
-  {
-   "address": "35.74.79.196",
-   "port": 443,
-   "observed_country": "JP",
-   "egress_ip": "2406:da14:3c:b002:b859:b400:7c61:ef5",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 35990,
-   "source_countries": [
-    "JP"
-   ],
-   "sources": [
-    "catalog:JP"
-   ],
-   "score": 27,
-   "last_rtt_ms": 481,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 11,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 522330,
-   "speed_ul_bps": 396442,
-   "success_ratio": 1.0,
-   "quality_rank": 6
-  },
-  {
-   "address": "172.233.64.181",
-   "port": 8443,
-   "observed_country": "JP",
-   "egress_ip": "2400:8905::2000:82ff:fe8f:39df",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 35990,
-   "source_countries": [
-    "JP"
-   ],
-   "sources": [
-    "catalog:JP"
-   ],
-   "score": 25,
-   "last_rtt_ms": 502,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 11,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 415949,
-   "speed_ul_bps": 216456,
-   "success_ratio": 1.0,
-   "quality_rank": 7
-  },
-  {
-   "address": "161.33.135.154",
-   "port": 443,
-   "observed_country": "JP",
-   "egress_ip": "161.33.135.154",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 35990,
-   "source_countries": [
-    "JP"
-   ],
-   "sources": [
-    "catalog:JP",
-    "domain:ProxyIP.JP.CMLiussss.net"
-   ],
-   "score": 18,
-   "last_rtt_ms": 476,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 7,
-   "failure_count": 3,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 628995,
-   "speed_ul_bps": 404272,
-   "success_ratio": 0.7,
-   "quality_rank": 8
   },
   {
    "address": "47.74.8.30",
@@ -292,8 +186,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-21T15:47:10Z",
-   "verification_age_s": 434,
+   "verification_timestamp": "2026-12-21T23:07:33Z",
+   "verification_age_s": 420,
    "source_countries": [
     "JP"
    ],
@@ -301,9 +195,9 @@
     "catalog:JP"
    ],
    "score": 16,
-   "last_rtt_ms": 595,
-   "last_success": "2026-12-21T15:47:10Z",
-   "success_count": 217,
+   "last_rtt_ms": 654,
+   "last_success": "2026-12-21T23:07:33Z",
+   "success_count": 218,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
@@ -315,7 +209,7 @@
    "speed_dl_bps": 167632,
    "speed_ul_bps": 150600,
    "success_ratio": 1.0,
-   "quality_rank": 9
+   "quality_rank": 6
   },
   {
    "address": "158.101.154.245",
@@ -328,7 +222,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-21T15:47:10Z",
-   "verification_age_s": 434,
+   "verification_age_s": 26843,
    "source_countries": [
     "JP"
    ],
@@ -348,7 +242,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
-   "quality_rank": 10
+   "quality_rank": 7
   },
   {
    "address": "212.135.211.79",
@@ -361,7 +255,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-21T15:47:10Z",
-   "verification_age_s": 434,
+   "verification_age_s": 26843,
    "source_countries": [
     "JP"
    ],
@@ -383,7 +277,141 @@
    "speed_dl_bps": 94922,
    "speed_ul_bps": 102522,
    "success_ratio": 0.91,
+   "quality_rank": 8
+  },
+  {
+   "address": "175.41.232.194",
+   "port": 443,
+   "observed_country": "JP",
+   "egress_ip": "2406:da14:3c:b000:70bc:dd5a:9a20:d21",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-21T23:07:33Z",
+   "verification_age_s": 420,
+   "source_countries": [
+    "JP"
+   ],
+   "sources": [
+    "catalog:JP"
+   ],
+   "score": 0,
+   "last_rtt_ms": 661,
+   "last_success": "2026-12-21T23:07:33Z",
+   "success_count": 11,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 1.0,
+   "quality_rank": 9
+  },
+  {
+   "address": "164.70.117.150",
+   "port": 8443,
+   "observed_country": "JP",
+   "egress_ip": "164.70.117.150",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-21T23:07:33Z",
+   "verification_age_s": 420,
+   "source_countries": [
+    "JP"
+   ],
+   "sources": [
+    "catalog:JP"
+   ],
+   "score": 0,
+   "last_rtt_ms": 662,
+   "last_success": "2026-12-21T23:07:33Z",
+   "success_count": 10,
+   "failure_count": 1,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 408870,
+   "speed_ul_bps": 325094,
+   "success_ratio": 0.91,
+   "quality_rank": 10
+  },
+  {
+   "address": "161.33.29.51",
+   "port": 443,
+   "observed_country": "JP",
+   "egress_ip": "2603:c023:8:9000:133c:e491:c918:5765",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-21T23:07:33Z",
+   "verification_age_s": 420,
+   "source_countries": [
+    "JP"
+   ],
+   "sources": [
+    "catalog:JP"
+   ],
+   "score": 0,
+   "last_rtt_ms": 684,
+   "last_success": "2026-12-21T23:07:33Z",
+   "success_count": 11,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 1.0,
    "quality_rank": 11
+  },
+  {
+   "address": "45.11.1.4",
+   "port": 443,
+   "observed_country": "JP",
+   "egress_ip": "2a02:6ea0:d32f::4187:bfcd",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-21T23:07:33Z",
+   "verification_age_s": 420,
+   "source_countries": [
+    "JP"
+   ],
+   "sources": [
+    "catalog:JP"
+   ],
+   "score": 0,
+   "last_rtt_ms": 703,
+   "last_success": "2026-12-21T23:07:33Z",
+   "success_count": 11,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 1.0,
+   "quality_rank": 12
   }
  ]
 }
