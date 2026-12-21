@@ -2,76 +2,6 @@
  "schema_version": 1,
  "endpoints": [
   {
-   "address": "192.129.242.251",
-   "port": 8443,
-   "observed_country": "US",
-   "egress_ip": "192.129.242.251",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 543,
-   "source_countries": [
-    "US"
-   ],
-   "sources": [
-    "catalog:US"
-   ],
-   "score": 76,
-   "last_rtt_ms": 104,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 240,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "passthrough",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 1634916,
-   "speed_ul_bps": 1538639,
-   "success_ratio": 1.0,
-   "quality_rank": 1
-  },
-  {
-   "address": "51.81.209.10",
-   "port": 443,
-   "observed_country": "US",
-   "egress_ip": "51.81.209.10",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 543,
-   "source_countries": [
-    "US"
-   ],
-   "sources": [
-    "catalog:US"
-   ],
-   "score": 76,
-   "last_rtt_ms": 118,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 65,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "passthrough",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 3147262,
-   "speed_ul_bps": 2344804,
-   "success_ratio": 1.0,
-   "quality_rank": 2
-  },
-  {
    "address": "52.230.146.177",
    "port": 443,
    "observed_country": "US",
@@ -81,18 +11,18 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 543,
+   "verification_timestamp": "2026-12-21T15:47:10Z",
+   "verification_age_s": 434,
    "source_countries": [
     "US"
    ],
    "sources": [
     "catalog:US"
    ],
-   "score": 71,
-   "last_rtt_ms": 235,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 65,
+   "score": 76,
+   "last_rtt_ms": 105,
+   "last_success": "2026-12-21T15:47:10Z",
+   "success_count": 66,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
@@ -104,44 +34,7 @@
    "speed_dl_bps": 1056224,
    "speed_ul_bps": 1002776,
    "success_ratio": 1.0,
-   "quality_rank": 3
-  },
-  {
-   "address": "40.160.239.172",
-   "port": 443,
-   "observed_country": "US",
-   "egress_ip": "40.160.239.172",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 543,
-   "source_countries": [
-    "US"
-   ],
-   "sources": [
-    "catalog:US",
-    "domain:ProxyIP.US.CMLiussss.net",
-    "domain:proxyip.cmliussss.net"
-   ],
-   "score": 69,
-   "last_rtt_ms": 283,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 104,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "passthrough",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 1882103,
-   "speed_ul_bps": 1869732,
-   "success_ratio": 1.0,
-   "quality_rank": 4
+   "quality_rank": 1
   },
   {
    "address": "178.156.139.174",
@@ -153,18 +46,18 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 543,
+   "verification_timestamp": "2026-12-21T15:47:10Z",
+   "verification_age_s": 434,
    "source_countries": [
     "US"
    ],
    "sources": [
     "catalog:US"
    ],
-   "score": 68,
-   "last_rtt_ms": 314,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 241,
+   "score": 74,
+   "last_rtt_ms": 160,
+   "last_success": "2026-12-21T15:47:10Z",
+   "success_count": 242,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
@@ -175,6 +68,113 @@
    "source": "ip-api+ipwho",
    "speed_dl_bps": 1407339,
    "speed_ul_bps": 1903368,
+   "success_ratio": 1.0,
+   "quality_rank": 2
+  },
+  {
+   "address": "40.160.239.172",
+   "port": 443,
+   "observed_country": "US",
+   "egress_ip": "40.160.239.172",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-21T15:47:10Z",
+   "verification_age_s": 434,
+   "source_countries": [
+    "US"
+   ],
+   "sources": [
+    "catalog:US",
+    "domain:ProxyIP.US.CMLiussss.net",
+    "domain:proxyip.cmliussss.net"
+   ],
+   "score": 72,
+   "last_rtt_ms": 204,
+   "last_success": "2026-12-21T15:47:10Z",
+   "success_count": 105,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "passthrough",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 1882103,
+   "speed_ul_bps": 1869732,
+   "success_ratio": 1.0,
+   "quality_rank": 3
+  },
+  {
+   "address": "192.129.242.251",
+   "port": 8443,
+   "observed_country": "US",
+   "egress_ip": "192.129.242.251",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-21T15:47:10Z",
+   "verification_age_s": 434,
+   "source_countries": [
+    "US"
+   ],
+   "sources": [
+    "catalog:US"
+   ],
+   "score": 71,
+   "last_rtt_ms": 230,
+   "last_success": "2026-12-21T15:47:10Z",
+   "success_count": 241,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "passthrough",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 1634916,
+   "speed_ul_bps": 1538639,
+   "success_ratio": 1.0,
+   "quality_rank": 4
+  },
+  {
+   "address": "51.81.209.10",
+   "port": 443,
+   "observed_country": "US",
+   "egress_ip": "51.81.209.10",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-21T15:47:10Z",
+   "verification_age_s": 434,
+   "source_countries": [
+    "US"
+   ],
+   "sources": [
+    "catalog:US"
+   ],
+   "score": 70,
+   "last_rtt_ms": 250,
+   "last_success": "2026-12-21T15:47:10Z",
+   "success_count": 66,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "passthrough",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 3147262,
+   "speed_ul_bps": 2344804,
    "success_ratio": 1.0,
    "quality_rank": 5
   },
@@ -188,8 +188,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 543,
+   "verification_timestamp": "2026-12-21T15:47:10Z",
+   "verification_age_s": 434,
    "source_countries": [
     "US"
    ],
@@ -198,10 +198,10 @@
     "domain:ProxyIP.US.CMLiussss.net",
     "domain:proxyip.cmliussss.net"
    ],
-   "score": 55,
-   "last_rtt_ms": 260,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 6,
+   "score": 58,
+   "last_rtt_ms": 180,
+   "last_success": "2026-12-21T15:47:10Z",
+   "success_count": 7,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
@@ -223,18 +223,18 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 543,
+   "verification_timestamp": "2026-12-21T15:47:10Z",
+   "verification_age_s": 434,
    "source_countries": [
     "US"
    ],
    "sources": [
     "catalog:US"
    ],
-   "score": 46,
-   "last_rtt_ms": 106,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 234,
+   "score": 42,
+   "last_rtt_ms": 221,
+   "last_success": "2026-12-21T15:47:10Z",
+   "success_count": 235,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
@@ -249,43 +249,6 @@
    "quality_rank": 7
   },
   {
-   "address": "192.9.250.241",
-   "port": 443,
-   "observed_country": "US",
-   "egress_ip": "192.9.250.241",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 543,
-   "source_countries": [
-    "US"
-   ],
-   "sources": [
-    "catalog:US",
-    "domain:ProxyIP.US.CMLiussss.net",
-    "domain:proxyip.cmliussss.net"
-   ],
-   "score": 33,
-   "last_rtt_ms": 327,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 228,
-   "failure_count": 2,
-   "status": "verified",
-   "capability": "passthrough",
-   "http_forwarding": false,
-   "risk": "high",
-   "ip_type": "vpn/proxy",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 1437067,
-   "speed_ul_bps": 924538,
-   "success_ratio": 0.99,
-   "quality_rank": 8
-  },
-  {
    "address": "20.39.37.65",
    "port": 443,
    "observed_country": "US",
@@ -295,8 +258,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 543,
+   "verification_timestamp": "2026-12-21T15:47:10Z",
+   "verification_age_s": 434,
    "source_countries": [
     "US"
    ],
@@ -305,10 +268,10 @@
     "domain:ProxyIP.US.CMLiussss.net",
     "domain:proxyip.cmliussss.net"
    ],
-   "score": 32,
-   "last_rtt_ms": 331,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 228,
+   "score": 38,
+   "last_rtt_ms": 190,
+   "last_success": "2026-12-21T15:47:10Z",
+   "success_count": 229,
    "failure_count": 4,
    "status": "verified",
    "capability": "passthrough",
@@ -320,6 +283,43 @@
    "speed_dl_bps": 1422850,
    "speed_ul_bps": 1330167,
    "success_ratio": 0.98,
+   "quality_rank": 8
+  },
+  {
+   "address": "192.9.250.241",
+   "port": 443,
+   "observed_country": "US",
+   "egress_ip": "192.9.250.241",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-21T15:47:10Z",
+   "verification_age_s": 434,
+   "source_countries": [
+    "US"
+   ],
+   "sources": [
+    "catalog:US",
+    "domain:ProxyIP.US.CMLiussss.net",
+    "domain:proxyip.cmliussss.net"
+   ],
+   "score": 38,
+   "last_rtt_ms": 207,
+   "last_success": "2026-12-21T15:47:10Z",
+   "success_count": 229,
+   "failure_count": 2,
+   "status": "verified",
+   "capability": "passthrough",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 1437067,
+   "speed_ul_bps": 924538,
+   "success_ratio": 0.99,
    "quality_rank": 9
   },
   {
@@ -332,8 +332,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-21T05:54:34Z",
-   "verification_age_s": 543,
+   "verification_timestamp": "2026-12-21T15:47:10Z",
+   "verification_age_s": 434,
    "source_countries": [
     "US"
    ],
@@ -342,10 +342,10 @@
     "domain:ProxyIP.US.CMLiussss.net",
     "domain:proxyip.cmliussss.net"
    ],
-   "score": 24,
-   "last_rtt_ms": 279,
-   "last_success": "2026-12-21T05:54:34Z",
-   "success_count": 4,
+   "score": 29,
+   "last_rtt_ms": 170,
+   "last_success": "2026-12-21T15:47:10Z",
+   "success_count": 5,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
