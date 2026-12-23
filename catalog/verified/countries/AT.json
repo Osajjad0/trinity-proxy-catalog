@@ -2,6 +2,41 @@
  "schema_version": 1,
  "endpoints": [
   {
+   "address": "37.252.189.207",
+   "port": 443,
+   "observed_country": "AT",
+   "egress_ip": "2a00:63c1:e:207::2",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-23T19:09:05Z",
+   "verification_age_s": 457,
+   "source_countries": [
+    "AT"
+   ],
+   "sources": [
+    "catalog:AT"
+   ],
+   "score": 29,
+   "last_rtt_ms": 470,
+   "last_success": "2026-12-23T19:09:05Z",
+   "success_count": 64,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 586238,
+   "speed_ul_bps": 480841,
+   "success_ratio": 1.0,
+   "quality_rank": 1
+  },
+  {
    "address": "152.53.111.168",
    "port": 443,
    "observed_country": "AT",
@@ -12,7 +47,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-23T11:39:17Z",
-   "verification_age_s": 467,
+   "verification_age_s": 27445,
    "source_countries": [
     "AT"
    ],
@@ -34,7 +69,42 @@
    "speed_dl_bps": 467004,
    "speed_ul_bps": 501707,
    "success_ratio": 0.78,
-   "quality_rank": 1
+   "quality_rank": 2
+  },
+  {
+   "address": "87.251.69.44",
+   "port": 443,
+   "observed_country": "AT",
+   "egress_ip": "87.251.69.44",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-23T19:09:05Z",
+   "verification_age_s": 457,
+   "source_countries": [
+    "AT"
+   ],
+   "sources": [
+    "catalog:AT"
+   ],
+   "score": 10,
+   "last_rtt_ms": 467,
+   "last_success": "2026-12-23T19:09:05Z",
+   "success_count": 41,
+   "failure_count": 23,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "isp",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 647517,
+   "speed_ul_bps": 391468,
+   "success_ratio": 0.64,
+   "quality_rank": 3
   },
   {
    "address": "152.53.110.2",
@@ -47,7 +117,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-23T11:39:17Z",
-   "verification_age_s": 467,
+   "verification_age_s": 27445,
    "source_countries": [
     "AT"
    ],
@@ -67,7 +137,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 0.41,
-   "quality_rank": 2
+   "quality_rank": 4
   }
  ]
 }

@@ -12,7 +12,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-23T11:39:17Z",
-   "verification_age_s": 467,
+   "verification_age_s": 27445,
    "source_countries": [
     "RU"
    ],
@@ -45,7 +45,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-23T11:39:17Z",
-   "verification_age_s": 467,
+   "verification_age_s": 27445,
    "source_countries": [
     "RU"
    ],
@@ -68,37 +68,70 @@
    "quality_rank": 2
   },
   {
-   "address": "45.95.203.111",
+   "address": "45.90.218.180",
    "port": 443,
    "observed_country": "RU",
-   "egress_ip": "45.95.203.111",
+   "egress_ip": "45.90.218.180",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-23T02:35:22Z",
-   "verification_age_s": 33102,
+   "verification_timestamp": "2026-12-23T19:09:05Z",
+   "verification_age_s": 457,
    "source_countries": [
     "RU"
    ],
    "sources": [
     "catalog:RU"
    ],
-   "score": 0,
-   "last_rtt_ms": 603,
-   "last_success": "2026-12-23T02:35:22Z",
-   "success_count": 11,
-   "failure_count": 2,
+   "score": 20,
+   "last_rtt_ms": 641,
+   "last_success": "2026-12-23T19:09:05Z",
+   "success_count": 13,
+   "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
-   "risk": "high",
-   "ip_type": "vpn/proxy",
+   "risk": "low",
+   "ip_type": "datacenter",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "success_ratio": 0.85,
+   "success_ratio": 1.0,
    "quality_rank": 3
+  },
+  {
+   "address": "193.32.188.215",
+   "port": 8443,
+   "observed_country": "RU",
+   "egress_ip": "193.32.188.215",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-23T19:09:05Z",
+   "verification_age_s": 457,
+   "source_countries": [
+    "RU"
+   ],
+   "sources": [
+    "catalog:RU"
+   ],
+   "score": 17,
+   "last_rtt_ms": 632,
+   "last_success": "2026-12-23T19:09:05Z",
+   "success_count": 12,
+   "failure_count": 1,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "isp",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 0.92,
+   "quality_rank": 4
   },
   {
    "address": "201.24.120.221",
@@ -111,7 +144,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-23T11:39:17Z",
-   "verification_age_s": 467,
+   "verification_age_s": 27445,
    "source_countries": [
     "RU"
    ],
@@ -133,7 +166,7 @@
    "speed_dl_bps": 363147,
    "speed_ul_bps": 265604,
    "success_ratio": 1.0,
-   "quality_rank": 4
+   "quality_rank": 5
   }
  ]
 }

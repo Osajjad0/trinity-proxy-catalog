@@ -2,41 +2,6 @@
  "schema_version": 1,
  "endpoints": [
   {
-   "address": "58.247.200.18",
-   "port": 443,
-   "observed_country": "CN",
-   "egress_ip": "58.247.200.18",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-23T11:39:17Z",
-   "verification_age_s": 467,
-   "source_countries": [
-    "CN"
-   ],
-   "sources": [
-    "catalog:CN"
-   ],
-   "score": 33,
-   "last_rtt_ms": 1775,
-   "last_success": "2026-12-23T11:39:17Z",
-   "success_count": 274,
-   "failure_count": 47,
-   "status": "verified",
-   "capability": "passthrough",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "isp",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 205270,
-   "speed_ul_bps": 195303,
-   "success_ratio": 0.85,
-   "quality_rank": 1
-  },
-  {
    "address": "39.98.224.123",
    "port": 443,
    "observed_country": "CN",
@@ -46,8 +11,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-23T11:39:17Z",
-   "verification_age_s": 467,
+   "verification_timestamp": "2026-12-23T19:09:05Z",
+   "verification_age_s": 457,
    "source_countries": [
     "CN"
    ],
@@ -55,9 +20,9 @@
     "catalog:CN"
    ],
    "score": 32,
-   "last_rtt_ms": 1511,
-   "last_success": "2026-12-23T11:39:17Z",
-   "success_count": 283,
+   "last_rtt_ms": 4337,
+   "last_success": "2026-12-23T19:09:05Z",
+   "success_count": 284,
    "failure_count": 38,
    "status": "verified",
    "capability": "passthrough",
@@ -69,6 +34,41 @@
    "speed_dl_bps": 32876,
    "speed_ul_bps": 37444,
    "success_ratio": 0.88,
+   "quality_rank": 1
+  },
+  {
+   "address": "58.247.200.18",
+   "port": 443,
+   "observed_country": "CN",
+   "egress_ip": "58.247.200.18",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-23T19:09:05Z",
+   "verification_age_s": 457,
+   "source_countries": [
+    "CN"
+   ],
+   "sources": [
+    "catalog:CN"
+   ],
+   "score": 8,
+   "last_rtt_ms": 1765,
+   "last_success": "2026-12-23T19:09:05Z",
+   "success_count": 275,
+   "failure_count": 47,
+   "status": "verified",
+   "capability": "tls-error",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "isp",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 205270,
+   "speed_ul_bps": 195303,
+   "success_ratio": 0.85,
    "quality_rank": 2
   }
  ]
