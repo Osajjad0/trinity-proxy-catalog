@@ -2,52 +2,17 @@
  "schema_version": 1,
  "endpoints": [
   {
-   "address": "64.176.9.246",
-   "port": 443,
-   "observed_country": "CL",
-   "egress_ip": "2001:19f0:c800:2fe7:5400:6ff:fe7c:1d33",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-23T19:09:05Z",
-   "verification_age_s": 457,
-   "source_countries": [
-    "CL"
-   ],
-   "sources": [
-    "catalog:CL"
-   ],
-   "score": 25,
-   "last_rtt_ms": 515,
-   "last_success": "2026-12-23T19:09:05Z",
-   "success_count": 321,
-   "failure_count": 1,
-   "status": "verified",
-   "capability": "cf-relay",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "datacenter",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 579286,
-   "speed_ul_bps": 448128,
-   "success_ratio": 1.0,
-   "quality_rank": 1
-  },
-  {
    "address": "186.67.70.55",
    "port": 443,
    "observed_country": "CL",
-   "egress_ip": null,
+   "egress_ip": "186.67.134.66",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-23T19:09:05Z",
-   "verification_age_s": 457,
+   "verification_timestamp": "2026-12-24T00:30:30Z",
+   "verification_age_s": 512,
    "source_countries": [
     "CL"
    ],
@@ -55,9 +20,9 @@
     "catalog:CL"
    ],
    "score": 25,
-   "last_rtt_ms": 522,
-   "last_success": "2026-12-23T19:09:05Z",
-   "success_count": 319,
+   "last_rtt_ms": 804,
+   "last_success": "2026-12-24T00:30:30Z",
+   "success_count": 320,
    "failure_count": 3,
    "status": "verified",
    "capability": "cf-relay",
@@ -69,6 +34,41 @@
    "speed_dl_bps": 705617,
    "speed_ul_bps": 433050,
    "success_ratio": 0.99,
+   "quality_rank": 1
+  },
+  {
+   "address": "64.176.9.246",
+   "port": 443,
+   "observed_country": "CL",
+   "egress_ip": "2001:19f0:c800:2fe7:5400:6ff:fe7c:1d33",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-24T00:30:30Z",
+   "verification_age_s": 512,
+   "source_countries": [
+    "CL"
+   ],
+   "sources": [
+    "catalog:CL"
+   ],
+   "score": 25,
+   "last_rtt_ms": 937,
+   "last_success": "2026-12-24T00:30:30Z",
+   "success_count": 322,
+   "failure_count": 1,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 579286,
+   "speed_ul_bps": 448128,
+   "success_ratio": 1.0,
    "quality_rank": 2
   }
  ]

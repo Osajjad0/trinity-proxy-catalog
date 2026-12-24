@@ -2,17 +2,17 @@
  "schema_version": 1,
  "endpoints": [
   {
-   "address": "219.76.13.167",
+   "address": "219.76.13.177",
    "port": 443,
    "observed_country": "HK",
-   "egress_ip": "219.76.13.167",
+   "egress_ip": "219.76.13.177",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-23T19:09:05Z",
-   "verification_age_s": 457,
+   "verification_timestamp": "2026-12-24T00:30:30Z",
+   "verification_age_s": 512,
    "source_countries": [
     "HK"
    ],
@@ -20,11 +20,11 @@
     "catalog:HK",
     "domain:ProxyIP.HK.CMLiussss.net"
    ],
-   "score": 47,
-   "last_rtt_ms": 827,
-   "last_success": "2026-12-23T19:09:05Z",
-   "success_count": 179,
-   "failure_count": 0,
+   "score": 48,
+   "last_rtt_ms": 743,
+   "last_success": "2026-12-24T00:30:30Z",
+   "success_count": 219,
+   "failure_count": 1,
    "status": "verified",
    "capability": "passthrough",
    "http_forwarding": false,
@@ -32,8 +32,8 @@
    "ip_type": "isp",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 181989,
-   "speed_ul_bps": 276570,
+   "speed_dl_bps": 406133,
+   "speed_ul_bps": 325903,
    "success_ratio": 1.0,
    "quality_rank": 1
   },
@@ -47,8 +47,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-23T19:09:05Z",
-   "verification_age_s": 457,
+   "verification_timestamp": "2026-12-24T00:30:30Z",
+   "verification_age_s": 512,
    "source_countries": [
     "HK"
    ],
@@ -57,9 +57,9 @@
     "domain:ProxyIP.HK.CMLiussss.net"
    ],
    "score": 47,
-   "last_rtt_ms": 828,
-   "last_success": "2026-12-23T19:09:05Z",
-   "success_count": 224,
+   "last_rtt_ms": 727,
+   "last_success": "2026-12-24T00:30:30Z",
+   "success_count": 225,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
@@ -74,6 +74,78 @@
    "quality_rank": 2
   },
   {
+   "address": "219.76.13.167",
+   "port": 443,
+   "observed_country": "HK",
+   "egress_ip": "219.76.13.167",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-24T00:30:30Z",
+   "verification_age_s": 512,
+   "source_countries": [
+    "HK"
+   ],
+   "sources": [
+    "catalog:HK",
+    "domain:ProxyIP.HK.CMLiussss.net"
+   ],
+   "score": 47,
+   "last_rtt_ms": 729,
+   "last_success": "2026-12-24T00:30:30Z",
+   "success_count": 180,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "passthrough",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "isp",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 181989,
+   "speed_ul_bps": 276570,
+   "success_ratio": 1.0,
+   "quality_rank": 3
+  },
+  {
+   "address": "219.76.13.166",
+   "port": 443,
+   "observed_country": "HK",
+   "egress_ip": "219.76.13.166",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-24T00:30:30Z",
+   "verification_age_s": 512,
+   "source_countries": [
+    "HK"
+   ],
+   "sources": [
+    "catalog:HK",
+    "domain:ProxyIP.HK.CMLiussss.net"
+   ],
+   "score": 47,
+   "last_rtt_ms": 747,
+   "last_success": "2026-12-24T00:30:30Z",
+   "success_count": 223,
+   "failure_count": 1,
+   "status": "verified",
+   "capability": "passthrough",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "isp",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 354406,
+   "speed_ul_bps": 281531,
+   "success_ratio": 1.0,
+   "quality_rank": 4
+  },
+  {
    "address": "154.16.183.190",
    "port": 443,
    "observed_country": "HK",
@@ -84,7 +156,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-23T19:09:05Z",
-   "verification_age_s": 457,
+   "verification_age_s": 19797,
    "source_countries": [
     "HK"
    ],
@@ -106,7 +178,7 @@
    "speed_dl_bps": 405619,
    "speed_ul_bps": 350152,
    "success_ratio": 0.95,
-   "quality_rank": 3
+   "quality_rank": 5
   },
   {
    "address": "103.39.78.118",
@@ -119,7 +191,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-23T19:09:05Z",
-   "verification_age_s": 457,
+   "verification_age_s": 19797,
    "source_countries": [
     "HK"
    ],
@@ -139,20 +211,56 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
-   "quality_rank": 4
+   "quality_rank": 6
   },
   {
-   "address": "122.10.119.252",
+   "address": "219.76.13.181",
    "port": 443,
    "observed_country": "HK",
-   "egress_ip": "2404:8c80:85:1067::4f",
+   "egress_ip": "219.76.13.181",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-23T11:39:17Z",
-   "verification_age_s": 27445,
+   "verification_timestamp": "2026-12-24T00:30:30Z",
+   "verification_age_s": 512,
+   "source_countries": [
+    "HK"
+   ],
+   "sources": [
+    "catalog:HK",
+    "domain:ProxyIP.HK.CMLiussss.net"
+   ],
+   "score": 17,
+   "last_rtt_ms": 737,
+   "last_success": "2026-12-24T00:30:30Z",
+   "success_count": 221,
+   "failure_count": 1,
+   "status": "verified",
+   "capability": "passthrough",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 356651,
+   "speed_ul_bps": 274781,
+   "success_ratio": 1.0,
+   "quality_rank": 7
+  },
+  {
+   "address": "151.242.125.102",
+   "port": 443,
+   "observed_country": "HK",
+   "egress_ip": "2a0e:97c0:7da:0:7048:b724:1114:5985",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-24T00:30:30Z",
+   "verification_age_s": 512,
    "source_countries": [
     "HK"
    ],
@@ -160,9 +268,9 @@
     "catalog:HK"
    ],
    "score": 0,
-   "last_rtt_ms": 886,
-   "last_success": "2026-12-23T11:39:17Z",
-   "success_count": 19,
+   "last_rtt_ms": 815,
+   "last_success": "2026-12-24T00:30:30Z",
+   "success_count": 20,
    "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
@@ -171,10 +279,10 @@
    "ip_type": "vpn/proxy",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 298583,
-   "speed_ul_bps": 224724,
+   "speed_dl_bps": 94133,
+   "speed_ul_bps": 109540,
    "success_ratio": 1.0,
-   "quality_rank": 5
+   "quality_rank": 8
   }
  ]
 }
