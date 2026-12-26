@@ -11,8 +11,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-26T17:45:24Z",
-   "verification_age_s": 529,
+   "verification_timestamp": "2026-12-26T22:03:50Z",
+   "verification_age_s": 478,
    "source_countries": [
     "CH"
    ],
@@ -20,9 +20,9 @@
     "catalog:CH"
    ],
    "score": 46,
-   "last_rtt_ms": 1417,
-   "last_success": "2026-12-26T17:45:24Z",
-   "success_count": 180,
+   "last_rtt_ms": 1118,
+   "last_success": "2026-12-26T22:03:50Z",
+   "success_count": 181,
    "failure_count": 3,
    "status": "verified",
    "capability": "passthrough",
@@ -47,7 +47,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T11:06:25Z",
-   "verification_age_s": 24468,
+   "verification_age_s": 39923,
    "source_countries": [
     "CH"
    ],
@@ -82,7 +82,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T11:06:25Z",
-   "verification_age_s": 24468,
+   "verification_age_s": 39923,
    "source_countries": [
     "CH"
    ],
@@ -117,7 +117,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T11:06:25Z",
-   "verification_age_s": 24468,
+   "verification_age_s": 39923,
    "source_countries": [
     "CH"
    ],
@@ -143,6 +143,76 @@
   },
   {
    "address": "83.228.193.188",
+   "port": 443,
+   "observed_country": "CH",
+   "egress_ip": "83.228.193.188",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-26T22:03:50Z",
+   "verification_age_s": 478,
+   "source_countries": [
+    "CH"
+   ],
+   "sources": [
+    "catalog:CH"
+   ],
+   "score": 26,
+   "last_rtt_ms": 512,
+   "last_success": "2026-12-26T22:03:50Z",
+   "success_count": 27,
+   "failure_count": 1,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 658172,
+   "speed_ul_bps": 473745,
+   "success_ratio": 0.96,
+   "quality_rank": 5
+  },
+  {
+   "address": "83.228.242.220",
+   "port": 443,
+   "observed_country": "CH",
+   "egress_ip": "2001:1600:18:202::bb",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-26T22:03:50Z",
+   "verification_age_s": 478,
+   "source_countries": [
+    "CH"
+   ],
+   "sources": [
+    "catalog:CH"
+   ],
+   "score": 26,
+   "last_rtt_ms": 515,
+   "last_success": "2026-12-26T22:03:50Z",
+   "success_count": 27,
+   "failure_count": 1,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "isp",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 639356,
+   "speed_ul_bps": 491085,
+   "success_ratio": 0.96,
+   "quality_rank": 6
+  },
+  {
+   "address": "83.228.193.188",
    "port": 8443,
    "observed_country": "CH",
    "egress_ip": "83.228.193.188",
@@ -152,7 +222,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T11:06:25Z",
-   "verification_age_s": 24468,
+   "verification_age_s": 39923,
    "source_countries": [
     "CH"
    ],
@@ -172,7 +242,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 0.96,
-   "quality_rank": 5
+   "quality_rank": 7
   },
   {
    "address": "193.228.128.110",
@@ -185,7 +255,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T11:06:25Z",
-   "verification_age_s": 24468,
+   "verification_age_s": 39923,
    "source_countries": [
     "CH"
    ],
@@ -205,7 +275,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 0.96,
-   "quality_rank": 6
+   "quality_rank": 8
   },
   {
    "address": "87.120.222.125",
@@ -218,7 +288,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T11:06:25Z",
-   "verification_age_s": 24468,
+   "verification_age_s": 39923,
    "source_countries": [
     "CH"
    ],
@@ -238,7 +308,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 0.96,
-   "quality_rank": 7
+   "quality_rank": 9
   },
   {
    "address": "179.43.156.121",
@@ -251,7 +321,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T17:45:24Z",
-   "verification_age_s": 529,
+   "verification_age_s": 15984,
    "source_countries": [
     "CH"
    ],
@@ -271,76 +341,6 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
-   "quality_rank": 8
-  },
-  {
-   "address": "146.70.233.25",
-   "port": 443,
-   "observed_country": "CH",
-   "egress_ip": "146.70.233.25",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-26T17:45:24Z",
-   "verification_age_s": 529,
-   "source_countries": [
-    "CH"
-   ],
-   "sources": [
-    "catalog:CH"
-   ],
-   "score": 20,
-   "last_rtt_ms": 674,
-   "last_success": "2026-12-26T17:45:24Z",
-   "success_count": 264,
-   "failure_count": 1,
-   "status": "verified",
-   "capability": "passthrough",
-   "http_forwarding": false,
-   "risk": "high",
-   "ip_type": "vpn/proxy",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 597063,
-   "speed_ul_bps": 477451,
-   "success_ratio": 1.0,
-   "quality_rank": 9
-  },
-  {
-   "address": "140.238.208.240",
-   "port": 443,
-   "observed_country": "CH",
-   "egress_ip": "140.238.208.240",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-26T17:45:24Z",
-   "verification_age_s": 529,
-   "source_countries": [
-    "CH"
-   ],
-   "sources": [
-    "catalog:CH"
-   ],
-   "score": 20,
-   "last_rtt_ms": 709,
-   "last_success": "2026-12-26T17:45:24Z",
-   "success_count": 242,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "passthrough",
-   "http_forwarding": false,
-   "risk": "high",
-   "ip_type": "vpn/proxy",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 480298,
-   "speed_ul_bps": 243098,
-   "success_ratio": 1.0,
    "quality_rank": 10
   },
   {
@@ -354,7 +354,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T17:45:24Z",
-   "verification_age_s": 529,
+   "verification_age_s": 15984,
    "source_countries": [
     "CH"
    ],
@@ -387,7 +387,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T17:45:24Z",
-   "verification_age_s": 529,
+   "verification_age_s": 15984,
    "source_countries": [
     "CH"
    ],
@@ -420,7 +420,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T17:45:24Z",
-   "verification_age_s": 529,
+   "verification_age_s": 15984,
    "source_countries": [
     "CH"
    ],
@@ -443,6 +443,142 @@
    "quality_rank": 13
   },
   {
+   "address": "146.70.233.25",
+   "port": 443,
+   "observed_country": "CH",
+   "egress_ip": null,
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-26T22:03:50Z",
+   "verification_age_s": 478,
+   "source_countries": [
+    "CH"
+   ],
+   "sources": [
+    "catalog:CH"
+   ],
+   "score": 20,
+   "last_rtt_ms": 511,
+   "last_success": "2026-12-26T22:03:50Z",
+   "success_count": 265,
+   "failure_count": 1,
+   "status": "verified",
+   "capability": "passthrough",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 597063,
+   "speed_ul_bps": 477451,
+   "success_ratio": 1.0,
+   "quality_rank": 14
+  },
+  {
+   "address": "140.238.208.240",
+   "port": 443,
+   "observed_country": "CH",
+   "egress_ip": "140.238.208.240",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-26T22:03:50Z",
+   "verification_age_s": 478,
+   "source_countries": [
+    "CH"
+   ],
+   "sources": [
+    "catalog:CH"
+   ],
+   "score": 20,
+   "last_rtt_ms": 512,
+   "last_success": "2026-12-26T22:03:50Z",
+   "success_count": 243,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "passthrough",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 480298,
+   "speed_ul_bps": 243098,
+   "success_ratio": 1.0,
+   "quality_rank": 15
+  },
+  {
+   "address": "179.237.108.163",
+   "port": 443,
+   "observed_country": "CH",
+   "egress_ip": "179.237.108.163",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-26T22:03:50Z",
+   "verification_age_s": 478,
+   "source_countries": [
+    "CH"
+   ],
+   "sources": [
+    "catalog:CH"
+   ],
+   "score": 20,
+   "last_rtt_ms": 513,
+   "last_success": "2026-12-26T22:03:50Z",
+   "success_count": 28,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 1.0,
+   "quality_rank": 16
+  },
+  {
+   "address": "179.237.108.163",
+   "port": 8443,
+   "observed_country": "CH",
+   "egress_ip": "179.237.108.163",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-26T22:03:50Z",
+   "verification_age_s": 478,
+   "source_countries": [
+    "CH"
+   ],
+   "sources": [
+    "catalog:CH"
+   ],
+   "score": 20,
+   "last_rtt_ms": 521,
+   "last_success": "2026-12-26T22:03:50Z",
+   "success_count": 28,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 1.0,
+   "quality_rank": 17
+  },
+  {
    "address": "83.228.193.229",
    "port": 443,
    "observed_country": "CH",
@@ -453,7 +589,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T11:06:25Z",
-   "verification_age_s": 24468,
+   "verification_age_s": 39923,
    "source_countries": [
     "CH"
    ],
@@ -473,7 +609,7 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 0.96,
-   "quality_rank": 14
+   "quality_rank": 18
   },
   {
    "address": "83.228.193.229",
@@ -486,7 +622,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-26T11:06:25Z",
-   "verification_age_s": 24468,
+   "verification_age_s": 39923,
    "source_countries": [
     "CH"
    ],
@@ -506,7 +642,42 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 0.96,
-   "quality_rank": 15
+   "quality_rank": 19
+  },
+  {
+   "address": "83.228.240.71",
+   "port": 443,
+   "observed_country": "CH",
+   "egress_ip": "2001:1600:18:203::16",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-26T22:03:50Z",
+   "verification_age_s": 478,
+   "source_countries": [
+    "CH"
+   ],
+   "sources": [
+    "catalog:CH"
+   ],
+   "score": 0,
+   "last_rtt_ms": 509,
+   "last_success": "2026-12-26T22:03:50Z",
+   "success_count": 28,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 448009,
+   "speed_ul_bps": 392718,
+   "success_ratio": 1.0,
+   "quality_rank": 20
   }
  ]
 }
