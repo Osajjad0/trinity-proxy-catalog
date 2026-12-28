@@ -2,41 +2,6 @@
  "schema_version": 1,
  "endpoints": [
   {
-   "address": "148.223.138.11",
-   "port": 443,
-   "observed_country": "MX",
-   "egress_ip": "200.38.208.194",
-   "country_confidence": "high",
-   "verification_sources": [
-    "cloudflare-trace",
-    "ipwho"
-   ],
-   "verification_timestamp": "2026-12-28T06:56:46Z",
-   "verification_age_s": 483,
-   "source_countries": [
-    "MX"
-   ],
-   "sources": [
-    "catalog:MX"
-   ],
-   "score": 42,
-   "last_rtt_ms": 219,
-   "last_success": "2026-12-28T06:56:46Z",
-   "success_count": 337,
-   "failure_count": 0,
-   "status": "verified",
-   "capability": "tls-error",
-   "http_forwarding": false,
-   "risk": "low",
-   "ip_type": "isp",
-   "confidence": "high",
-   "source": "ip-api+ipwho",
-   "speed_dl_bps": 796620,
-   "speed_ul_bps": 680168,
-   "success_ratio": 1.0,
-   "quality_rank": 1
-  },
-  {
    "address": "216.238.78.167",
    "port": 443,
    "observed_country": "MX",
@@ -46,18 +11,18 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-28T06:56:46Z",
-   "verification_age_s": 483,
+   "verification_timestamp": "2026-12-28T19:14:45Z",
+   "verification_age_s": 465,
    "source_countries": [
     "MX"
    ],
    "sources": [
     "catalog:MX"
    ],
-   "score": 42,
-   "last_rtt_ms": 232,
-   "last_success": "2026-12-28T06:56:46Z",
-   "success_count": 336,
+   "score": 41,
+   "last_rtt_ms": 270,
+   "last_success": "2026-12-28T19:14:45Z",
+   "success_count": 337,
    "failure_count": 1,
    "status": "verified",
    "capability": "cf-relay",
@@ -69,42 +34,42 @@
    "speed_dl_bps": 1069672,
    "speed_ul_bps": 617495,
    "success_ratio": 1.0,
-   "quality_rank": 2
+   "quality_rank": 1
   },
   {
-   "address": "201.149.15.14",
-   "port": 21585,
+   "address": "148.223.138.11",
+   "port": 443,
    "observed_country": "MX",
-   "egress_ip": "201.149.15.14",
+   "egress_ip": "200.38.208.194",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-28T06:56:46Z",
-   "verification_age_s": 483,
+   "verification_timestamp": "2026-12-28T19:14:45Z",
+   "verification_age_s": 465,
    "source_countries": [
     "MX"
    ],
    "sources": [
     "catalog:MX"
    ],
-   "score": 0,
-   "last_rtt_ms": 259,
-   "last_success": "2026-12-28T06:56:46Z",
-   "success_count": 311,
-   "failure_count": 26,
+   "score": 37,
+   "last_rtt_ms": 339,
+   "last_success": "2026-12-28T19:14:45Z",
+   "success_count": 338,
+   "failure_count": 0,
    "status": "verified",
-   "capability": "cf-relay",
+   "capability": "tls-error",
    "http_forwarding": false,
-   "risk": "high",
-   "ip_type": "vpn/proxy",
+   "risk": "low",
+   "ip_type": "isp",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 937610,
-   "speed_ul_bps": 504976,
-   "success_ratio": 0.92,
-   "quality_rank": 3
+   "speed_dl_bps": 796620,
+   "speed_ul_bps": 680168,
+   "success_ratio": 1.0,
+   "quality_rank": 2
   },
   {
    "address": "131.196.254.151",
@@ -116,8 +81,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-28T06:56:46Z",
-   "verification_age_s": 483,
+   "verification_timestamp": "2026-12-28T19:14:45Z",
+   "verification_age_s": 465,
    "source_countries": [
     "MX"
    ],
@@ -125,9 +90,9 @@
     "catalog:MX"
    ],
    "score": 0,
-   "last_rtt_ms": 359,
-   "last_success": "2026-12-28T06:56:46Z",
-   "success_count": 316,
+   "last_rtt_ms": 301,
+   "last_success": "2026-12-28T19:14:45Z",
+   "success_count": 317,
    "failure_count": 21,
    "status": "verified",
    "capability": "cf-relay",
@@ -139,6 +104,41 @@
    "speed_dl_bps": 1023179,
    "speed_ul_bps": 754821,
    "success_ratio": 0.94,
+   "quality_rank": 3
+  },
+  {
+   "address": "201.149.15.14",
+   "port": 21585,
+   "observed_country": "MX",
+   "egress_ip": "201.149.15.14",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-28T19:14:45Z",
+   "verification_age_s": 465,
+   "source_countries": [
+    "MX"
+   ],
+   "sources": [
+    "catalog:MX"
+   ],
+   "score": 0,
+   "last_rtt_ms": 302,
+   "last_success": "2026-12-28T19:14:45Z",
+   "success_count": 312,
+   "failure_count": 26,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 937610,
+   "speed_ul_bps": 504976,
+   "success_ratio": 0.92,
    "quality_rank": 4
   }
  ]
