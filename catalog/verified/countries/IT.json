@@ -2,6 +2,41 @@
  "schema_version": 1,
  "endpoints": [
   {
+   "address": "72.146.234.10",
+   "port": 443,
+   "observed_country": "IT",
+   "egress_ip": "72.146.234.10",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-29T03:03:54Z",
+   "verification_age_s": 538,
+   "source_countries": [
+    "IT"
+   ],
+   "sources": [
+    "catalog:IT"
+   ],
+   "score": 39,
+   "last_rtt_ms": 649,
+   "last_success": "2026-12-29T03:03:54Z",
+   "success_count": 270,
+   "failure_count": 16,
+   "status": "verified",
+   "capability": "passthrough",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 461557,
+   "speed_ul_bps": 376137,
+   "success_ratio": 0.94,
+   "quality_rank": 1
+  },
+  {
    "address": "80.211.24.32",
    "port": 443,
    "observed_country": "IT",
@@ -12,7 +47,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-28T19:14:45Z",
-   "verification_age_s": 465,
+   "verification_age_s": 28687,
    "source_countries": [
     "IT"
    ],
@@ -34,7 +69,7 @@
    "speed_dl_bps": 503861,
    "speed_ul_bps": 375005,
    "success_ratio": 1.0,
-   "quality_rank": 1
+   "quality_rank": 2
   },
   {
    "address": "172.238.238.203",
@@ -47,7 +82,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-28T19:14:45Z",
-   "verification_age_s": 465,
+   "verification_age_s": 28687,
    "source_countries": [
     "IT"
    ],
@@ -69,7 +104,7 @@
    "speed_dl_bps": 453083,
    "speed_ul_bps": 203483,
    "success_ratio": 1.0,
-   "quality_rank": 2
+   "quality_rank": 3
   },
   {
    "address": "158.180.231.216",
@@ -81,8 +116,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-28T19:14:45Z",
-   "verification_age_s": 465,
+   "verification_timestamp": "2026-12-29T03:03:54Z",
+   "verification_age_s": 538,
    "source_countries": [
     "IT"
    ],
@@ -90,9 +125,9 @@
     "catalog:IT"
    ],
    "score": 22,
-   "last_rtt_ms": 526,
-   "last_success": "2026-12-28T19:14:45Z",
-   "success_count": 295,
+   "last_rtt_ms": 646,
+   "last_success": "2026-12-29T03:03:54Z",
+   "success_count": 296,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
@@ -104,7 +139,7 @@
    "speed_dl_bps": 503492,
    "speed_ul_bps": 400732,
    "success_ratio": 1.0,
-   "quality_rank": 3
+   "quality_rank": 4
   },
   {
    "address": "89.46.70.144",
@@ -117,7 +152,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-28T19:14:45Z",
-   "verification_age_s": 465,
+   "verification_age_s": 28687,
    "source_countries": [
     "IT"
    ],
@@ -139,7 +174,42 @@
    "speed_dl_bps": 668629,
    "speed_ul_bps": 416247,
    "success_ratio": 0.88,
-   "quality_rank": 4
+   "quality_rank": 5
+  },
+  {
+   "address": "94.177.160.180",
+   "port": 443,
+   "observed_country": "IT",
+   "egress_ip": "2a00:6d40:72:100::385",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-29T03:03:54Z",
+   "verification_age_s": 538,
+   "source_countries": [
+    "IT"
+   ],
+   "sources": [
+    "catalog:IT"
+   ],
+   "score": 11,
+   "last_rtt_ms": 692,
+   "last_success": "2026-12-29T03:03:54Z",
+   "success_count": 105,
+   "failure_count": 17,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "datacenter",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 414460,
+   "speed_ul_bps": 353364,
+   "success_ratio": 0.86,
+   "quality_rank": 6
   },
   {
    "address": "4.232.64.201",
@@ -151,18 +221,18 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-28T19:14:45Z",
-   "verification_age_s": 465,
+   "verification_timestamp": "2026-12-29T03:03:54Z",
+   "verification_age_s": 538,
    "source_countries": [
     "IT"
    ],
    "sources": [
     "catalog:IT"
    ],
-   "score": 10,
-   "last_rtt_ms": 460,
-   "last_success": "2026-12-28T19:14:45Z",
-   "success_count": 246,
+   "score": 8,
+   "last_rtt_ms": 641,
+   "last_success": "2026-12-29T03:03:54Z",
+   "success_count": 247,
    "failure_count": 39,
    "status": "verified",
    "capability": "passthrough",
@@ -174,7 +244,7 @@
    "speed_dl_bps": 538259,
    "speed_ul_bps": 454567,
    "success_ratio": 0.86,
-   "quality_rank": 5
+   "quality_rank": 7
   },
   {
    "address": "87.120.237.36",
@@ -187,7 +257,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2026-12-28T19:14:45Z",
-   "verification_age_s": 465,
+   "verification_age_s": 28687,
    "source_countries": [
     "IT"
    ],
@@ -209,7 +279,7 @@
    "speed_dl_bps": 455840,
    "speed_ul_bps": 370269,
    "success_ratio": 0.99,
-   "quality_rank": 6
+   "quality_rank": 8
   }
  ]
 }
