@@ -2,17 +2,52 @@
  "schema_version": 1,
  "endpoints": [
   {
-   "address": "185.175.58.196",
+   "address": "152.53.111.168",
    "port": 443,
    "observed_country": "AT",
-   "egress_ip": "185.175.58.196",
+   "egress_ip": "2a0a:4cc0:80:3e47:18d1:ceff:fe2c:3d9b",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2026-12-30T12:00:24Z",
-   "verification_age_s": 28307,
+   "verification_timestamp": "2026-12-31T01:08:46Z",
+   "verification_age_s": 514,
+   "source_countries": [
+    "AT"
+   ],
+   "sources": [
+    "catalog:AT"
+   ],
+   "score": 10,
+   "last_rtt_ms": 661,
+   "last_success": "2026-12-31T01:08:46Z",
+   "success_count": 55,
+   "failure_count": 14,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "isp",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "speed_dl_bps": 467004,
+   "speed_ul_bps": 501707,
+   "success_ratio": 0.8,
+   "quality_rank": 1
+  },
+  {
+   "address": "152.53.110.2",
+   "port": 443,
+   "observed_country": "AT",
+   "egress_ip": "2a0a:4cc0:80:32dc:64b6:a3ff:fe33:7f83",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2026-12-31T01:08:46Z",
+   "verification_age_s": 514,
    "source_countries": [
     "AT"
    ],
@@ -20,21 +55,19 @@
     "catalog:AT"
    ],
    "score": 0,
-   "last_rtt_ms": 454,
-   "last_success": "2026-12-30T12:00:24Z",
-   "success_count": 68,
-   "failure_count": 0,
+   "last_rtt_ms": 730,
+   "last_success": "2026-12-31T01:08:46Z",
+   "success_count": 31,
+   "failure_count": 38,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
-   "risk": "high",
-   "ip_type": "vpn/proxy",
+   "risk": "low",
+   "ip_type": "isp",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 605245,
-   "speed_ul_bps": 400959,
-   "success_ratio": 1.0,
-   "quality_rank": 1
+   "success_ratio": 0.45,
+   "quality_rank": 2
   }
  ]
 }
