@@ -11,18 +11,18 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2027-01-01T16:48:56Z",
-   "verification_age_s": 436,
+   "verification_timestamp": "2027-01-01T23:52:07Z",
+   "verification_age_s": 370,
    "source_countries": [
     "PL"
    ],
    "sources": [
     "catalog:PL"
    ],
-   "score": 52,
-   "last_rtt_ms": 474,
-   "last_success": "2027-01-01T16:48:56Z",
-   "success_count": 249,
+   "score": 50,
+   "last_rtt_ms": 507,
+   "last_success": "2027-01-01T23:52:07Z",
+   "success_count": 250,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
@@ -46,8 +46,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2027-01-01T16:48:56Z",
-   "verification_age_s": 436,
+   "verification_timestamp": "2027-01-01T23:52:07Z",
+   "verification_age_s": 370,
    "source_countries": [
     "PL"
    ],
@@ -55,9 +55,9 @@
     "catalog:PL"
    ],
    "score": 50,
-   "last_rtt_ms": 625,
-   "last_success": "2027-01-01T16:48:56Z",
-   "success_count": 232,
+   "last_rtt_ms": 657,
+   "last_success": "2027-01-01T23:52:07Z",
+   "success_count": 233,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
@@ -82,7 +82,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2027-01-01T16:48:56Z",
-   "verification_age_s": 436,
+   "verification_age_s": 25761,
    "source_countries": [
     "PL"
    ],
@@ -115,7 +115,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2027-01-01T16:48:56Z",
-   "verification_age_s": 436,
+   "verification_age_s": 25761,
    "source_countries": [
     "PL"
    ],
@@ -138,6 +138,39 @@
    "quality_rank": 4
   },
   {
+   "address": "78.11.241.61",
+   "port": 443,
+   "observed_country": "PL",
+   "egress_ip": "78.11.241.61",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2027-01-01T23:52:07Z",
+   "verification_age_s": 370,
+   "source_countries": [
+    "PL"
+   ],
+   "sources": [
+    "catalog:PL"
+   ],
+   "score": 20,
+   "last_rtt_ms": 558,
+   "last_success": "2027-01-01T23:52:07Z",
+   "success_count": 19,
+   "failure_count": 0,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "low",
+   "ip_type": "isp",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 1.0,
+   "quality_rank": 5
+  },
+  {
    "address": "45.144.48.193",
    "port": 8443,
    "observed_country": "PL",
@@ -148,7 +181,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2027-01-01T16:48:56Z",
-   "verification_age_s": 436,
+   "verification_age_s": 25761,
    "source_countries": [
     "PL"
    ],
@@ -168,20 +201,20 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 0.68,
-   "quality_rank": 5
+   "quality_rank": 6
   },
   {
-   "address": "82.118.20.234",
-   "port": 443,
+   "address": "45.140.204.38",
+   "port": 8443,
    "observed_country": "PL",
-   "egress_ip": "82.118.20.234",
+   "egress_ip": "2a05:541:141:2e::1",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2027-01-01T07:15:16Z",
-   "verification_age_s": 34856,
+   "verification_timestamp": "2027-01-01T23:52:07Z",
+   "verification_age_s": 370,
    "source_countries": [
     "PL"
    ],
@@ -189,8 +222,8 @@
     "catalog:PL"
    ],
    "score": 0,
-   "last_rtt_ms": 513,
-   "last_success": "2027-01-01T07:15:16Z",
+   "last_rtt_ms": 529,
+   "last_success": "2027-01-01T23:52:07Z",
    "success_count": 19,
    "failure_count": 0,
    "status": "verified",
@@ -201,7 +234,40 @@
    "confidence": "high",
    "source": "ip-api+ipwho",
    "success_ratio": 1.0,
-   "quality_rank": 6
+   "quality_rank": 7
+  },
+  {
+   "address": "78.17.43.6",
+   "port": 2053,
+   "observed_country": "PL",
+   "egress_ip": "78.17.43.6",
+   "country_confidence": "high",
+   "verification_sources": [
+    "cloudflare-trace",
+    "ipwho"
+   ],
+   "verification_timestamp": "2027-01-01T23:52:07Z",
+   "verification_age_s": 370,
+   "source_countries": [
+    "PL"
+   ],
+   "sources": [
+    "catalog:PL"
+   ],
+   "score": 0,
+   "last_rtt_ms": 543,
+   "last_success": "2027-01-01T23:52:07Z",
+   "success_count": 12,
+   "failure_count": 7,
+   "status": "verified",
+   "capability": "cf-relay",
+   "http_forwarding": false,
+   "risk": "high",
+   "ip_type": "vpn/proxy",
+   "confidence": "high",
+   "source": "ip-api+ipwho",
+   "success_ratio": 0.63,
+   "quality_rank": 8
   }
  ]
 }
