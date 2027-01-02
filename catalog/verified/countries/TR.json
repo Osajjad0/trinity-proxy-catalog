@@ -11,8 +11,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2027-01-01T23:52:07Z",
-   "verification_age_s": 370,
+   "verification_timestamp": "2027-01-02T06:46:21Z",
+   "verification_age_s": 469,
    "source_countries": [
     "TR"
    ],
@@ -21,9 +21,9 @@
     "domain:tr.diam4.ggff.net"
    ],
    "score": 50,
-   "last_rtt_ms": 765,
-   "last_success": "2027-01-01T23:52:07Z",
-   "success_count": 275,
+   "last_rtt_ms": 928,
+   "last_success": "2027-01-02T06:46:21Z",
+   "success_count": 276,
    "failure_count": 0,
    "status": "verified",
    "capability": "passthrough",
@@ -48,18 +48,18 @@
     "ipwho"
    ],
    "verification_timestamp": "2027-01-01T23:52:07Z",
-   "verification_age_s": 370,
+   "verification_age_s": 25323,
    "source_countries": [
     "TR"
    ],
    "sources": [
     "catalog:TR"
    ],
-   "score": 40,
+   "score": 39,
    "last_rtt_ms": 750,
    "last_success": "2027-01-01T23:52:07Z",
    "success_count": 239,
-   "failure_count": 9,
+   "failure_count": 10,
    "status": "verified",
    "capability": "passthrough",
    "http_forwarding": false,
@@ -82,8 +82,8 @@
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2027-01-01T23:52:07Z",
-   "verification_age_s": 370,
+   "verification_timestamp": "2027-01-02T06:46:21Z",
+   "verification_age_s": 469,
    "source_countries": [
     "TR"
    ],
@@ -91,9 +91,9 @@
     "catalog:TR"
    ],
    "score": 31,
-   "last_rtt_ms": 762,
-   "last_success": "2027-01-01T23:52:07Z",
-   "success_count": 154,
+   "last_rtt_ms": 919,
+   "last_success": "2027-01-02T06:46:21Z",
+   "success_count": 155,
    "failure_count": 83,
    "status": "verified",
    "capability": "passthrough",
@@ -108,39 +108,38 @@
    "quality_rank": 3
   },
   {
-   "address": "213.155.119.28",
-   "port": 443,
+   "address": "185.113.223.183",
+   "port": 8443,
    "observed_country": "TR",
-   "egress_ip": "213.155.119.28",
+   "egress_ip": "185.113.223.183",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2027-01-01T16:48:56Z",
-   "verification_age_s": 25761,
+   "verification_timestamp": "2027-01-02T06:46:21Z",
+   "verification_age_s": 469,
    "source_countries": [
     "TR"
    ],
    "sources": [
-    "catalog:TR",
-    "domain:tr.diam4.ggff.net"
+    "catalog:TR"
    ],
-   "score": 22,
-   "last_rtt_ms": 608,
-   "last_success": "2027-01-01T16:48:56Z",
-   "success_count": 46,
-   "failure_count": 1,
+   "score": 25,
+   "last_rtt_ms": 798,
+   "last_success": "2027-01-02T06:46:21Z",
+   "success_count": 49,
+   "failure_count": 0,
    "status": "verified",
    "capability": "cf-relay",
    "http_forwarding": false,
    "risk": "low",
-   "ip_type": "datacenter",
+   "ip_type": "isp",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 374218,
-   "speed_ul_bps": 290381,
-   "success_ratio": 0.98,
+   "speed_dl_bps": 420305,
+   "speed_ul_bps": 234156,
+   "success_ratio": 1.0,
    "quality_rank": 4
   },
   {
@@ -154,7 +153,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2027-01-01T23:52:07Z",
-   "verification_age_s": 370,
+   "verification_age_s": 25323,
    "source_countries": [
     "TR"
    ],
@@ -190,7 +189,7 @@
     "ipwho"
    ],
    "verification_timestamp": "2027-01-01T23:52:07Z",
-   "verification_age_s": 370,
+   "verification_age_s": 25323,
    "source_countries": [
     "TR"
    ],
@@ -213,38 +212,39 @@
    "quality_rank": 6
   },
   {
-   "address": "185.219.134.25",
-   "port": 31564,
+   "address": "185.255.93.189",
+   "port": 443,
    "observed_country": "TR",
-   "egress_ip": "185.219.134.25",
+   "egress_ip": "185.255.93.189",
    "country_confidence": "high",
    "verification_sources": [
     "cloudflare-trace",
     "ipwho"
    ],
-   "verification_timestamp": "2027-01-01T16:48:56Z",
-   "verification_age_s": 25761,
+   "verification_timestamp": "2027-01-02T06:46:21Z",
+   "verification_age_s": 469,
    "source_countries": [
     "TR"
    ],
    "sources": [
-    "catalog:TR"
+    "catalog:TR",
+    "domain:tr.diam4.ggff.net"
    ],
    "score": 0,
-   "last_rtt_ms": 549,
-   "last_success": "2027-01-01T16:48:56Z",
-   "success_count": 49,
-   "failure_count": 0,
+   "last_rtt_ms": 782,
+   "last_success": "2027-01-02T06:46:21Z",
+   "success_count": 46,
+   "failure_count": 2,
    "status": "verified",
-   "capability": "cf-relay",
+   "capability": "sni-terminate",
    "http_forwarding": false,
    "risk": "high",
    "ip_type": "vpn/proxy",
    "confidence": "high",
    "source": "ip-api+ipwho",
-   "speed_dl_bps": 479419,
-   "speed_ul_bps": 409487,
-   "success_ratio": 1.0,
+   "speed_dl_bps": 360859,
+   "speed_ul_bps": 286385,
+   "success_ratio": 0.96,
    "quality_rank": 7
   }
  ]
